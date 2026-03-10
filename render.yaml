@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: t20-wc-dashboard
+    env: python
+    buildCommand: "pip install -r requirements.txt"
+    startCommand: "gunicorn -w 4 -b 0.0.0.0:$PORT nl_query_server:app"
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.13.0
+      - key: GEMINI_API_KEY
+        sync: false # Must be set manually in the Render dashboard

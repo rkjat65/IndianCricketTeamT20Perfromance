@@ -1,0 +1,132 @@
+match_id,date,innings,batting_team,bowling_team,wicket_number,player_out,dismissal_kind,score_at_wicket,overs_at_wicket,balls_at_wicket,bowler
+1512721,2026-02-07,1,India,United States of America,1,Abhishek Sharma,caught,8,1.2,8,Ali Khan
+1512721,2026-02-07,1,India,United States of America,2,Ishan Kishan,caught,45,5.2,32,SC van Schalkwyk
+1512721,2026-02-07,1,India,United States of America,3,Tilak Varma,caught,46,5.5,35,SC van Schalkwyk
+1512721,2026-02-07,1,India,United States of America,4,S Dube,caught,46,6.0,36,SC van Schalkwyk
+1512721,2026-02-07,1,India,United States of America,5,RK Singh,caught,72,11.4,70,Mohammad Mohsin
+1512721,2026-02-07,1,India,United States of America,6,HH Pandya,caught,77,12.4,76,Harmeet Singh
+1512721,2026-02-07,1,India,United States of America,7,AR Patel,caught,118,16.4,100,Harmeet Singh
+1512721,2026-02-07,1,India,United States of America,8,Arshdeep Singh,caught,140,19.0,114,SC van Schalkwyk
+1512721,2026-02-07,1,India,United States of America,9,CV Varun,run out,161,20.0,120,SN Netravalkar
+1512721,2026-02-07,2,United States of America,India,1,AGS Gous,caught,8,1.4,10,Mohammed Siraj
+1512721,2026-02-07,2,United States of America,India,2,MD Patel,caught,11,2.1,13,Arshdeep Singh
+1512721,2026-02-07,2,United States of America,India,3,SR Mukkamalla,caught,13,3.2,20,Mohammed Siraj
+1512721,2026-02-07,2,United States of America,India,4,Milind Kumar,stumped,71,12.0,72,CV Varun
+1512721,2026-02-07,2,United States of America,India,5,SP Krishnamurthi,caught,98,15.2,92,AR Patel
+1512721,2026-02-07,2,United States of America,India,6,Harmeet Singh,caught,98,15.3,93,AR Patel
+1512721,2026-02-07,2,United States of America,India,7,Mohammad Mohsin,caught,110,17.4,106,Arshdeep Singh
+1512721,2026-02-07,2,United States of America,India,8,Shubham Ranjane,lbw,132,20.0,120,Mohammed Siraj
+1512736,2026-02-12,1,India,Namibia,1,SV Samson,caught,25,2.0,12,B Shikongo
+1512736,2026-02-12,1,India,Namibia,2,Ishan Kishan,caught,104,7.1,43,MG Erasmus
+1512736,2026-02-12,1,India,Namibia,3,SA Yadav,stumped,120,10.1,61,BM Scholtz
+1512736,2026-02-12,1,India,Namibia,4,Tilak Varma,caught,124,11.5,71,MG Erasmus
+1512736,2026-02-12,1,India,Namibia,5,HH Pandya,caught,205,18.2,110,MG Erasmus
+1512736,2026-02-12,1,India,Namibia,6,S Dube,run out,205,18.3,111,MG Erasmus
+1512736,2026-02-12,1,India,Namibia,7,AR Patel,bowled,206,19.0,114,MG Erasmus
+1512736,2026-02-12,1,India,Namibia,8,RK Singh,caught,206,19.3,117,JJ Smit
+1512736,2026-02-12,1,India,Namibia,9,Arshdeep Singh,run out,209,20.0,120,JJ Smit
+1512736,2026-02-12,2,Namibia,India,1,JN Frylinck,caught,33,3.4,22,Arshdeep Singh
+1512736,2026-02-12,2,Namibia,India,2,L Steenkamp,bowled,67,7.1,43,CV Varun
+1512736,2026-02-12,2,Namibia,India,3,JN Loftie-Eaton,caught,86,9.2,56,CV Varun
+1512736,2026-02-12,2,Namibia,India,4,JJ Smit,bowled,86,9.4,58,CV Varun
+1512736,2026-02-12,2,Namibia,India,5,MG Erasmus,caught,88,10.1,61,AR Patel
+1512736,2026-02-12,2,Namibia,India,6,MB Kruger,caught,94,12.3,75,AR Patel
+1512736,2026-02-12,2,Namibia,India,7,R Trumpelmann,bowled,111,16.4,100,JJ Bumrah
+1512736,2026-02-12,2,Namibia,India,8,BM Scholtz,caught,116,17.3,105,HH Pandya
+1512736,2026-02-12,2,Namibia,India,9,B Shikongo,lbw,116,17.4,106,HH Pandya
+1512736,2026-02-12,2,Namibia,India,10,ZE Green,hit wicket,116,18.2,110,S Dube
+1512745,2026-02-15,1,India,Pakistan,1,Abhishek Sharma,caught,1,1.0,6,Agha Salman
+1512745,2026-02-15,1,India,Pakistan,2,Ishan Kishan,bowled,88,8.4,52,Saim Ayub
+1512745,2026-02-15,1,India,Pakistan,3,Tilak Varma,lbw,126,14.2,86,Saim Ayub
+1512745,2026-02-15,1,India,Pakistan,4,HH Pandya,caught,126,14.3,87,Saim Ayub
+1512745,2026-02-15,1,India,Pakistan,5,SA Yadav,caught,159,18.5,113,Usman Tariq
+1512745,2026-02-15,1,India,Pakistan,6,S Dube,run out,175,19.5,119,Shaheen Shah Afridi
+1512745,2026-02-15,1,India,Pakistan,7,AR Patel,caught,175,20.0,120,Shaheen Shah Afridi
+1512745,2026-02-15,2,Pakistan,India,1,Sahibzada Farhan,caught,0,0.4,4,HH Pandya
+1512745,2026-02-15,2,Pakistan,India,2,Saim Ayub,lbw,6,1.2,8,JJ Bumrah
+1512745,2026-02-15,2,Pakistan,India,3,Agha Salman,caught,13,2.0,12,JJ Bumrah
+1512745,2026-02-15,2,Pakistan,India,4,Babar Azam,bowled,34,4.5,29,AR Patel
+1512745,2026-02-15,2,Pakistan,India,5,Usman Khan,stumped,73,10.4,64,AR Patel
+1512745,2026-02-15,2,Pakistan,India,6,Mohammad Nawaz,caught,78,11.4,70,Kuldeep Yadav
+1512745,2026-02-15,2,Pakistan,India,7,Shadab Khan,caught,78,12.1,73,Tilak Varma
+1512745,2026-02-15,2,Pakistan,India,8,Faheem Ashraf,caught,97,15.3,93,CV Varun
+1512745,2026-02-15,2,Pakistan,India,9,Abrar Ahmed,lbw,97,15.4,94,CV Varun
+1512745,2026-02-15,2,Pakistan,India,10,Usman Tariq,bowled,114,18.0,108,HH Pandya
+1512754,2026-02-18,1,India,Netherlands,1,Abhishek Sharma,bowled,0,0.3,3,A Dutt
+1512754,2026-02-18,1,India,Netherlands,2,Ishan Kishan,bowled,39,4.2,26,A Dutt
+1512754,2026-02-18,1,India,Netherlands,3,Tilak Varma,caught,69,9.0,54,LV van Beek
+1512754,2026-02-18,1,India,Netherlands,4,SA Yadav,caught,110,13.3,81,K Klein
+1512754,2026-02-18,1,India,Netherlands,5,S Dube,caught,186,19.2,116,LV van Beek
+1512754,2026-02-18,1,India,Netherlands,6,HH Pandya,caught,193,20.0,120,LV van Beek
+1512754,2026-02-18,2,Netherlands,India,1,MP O'Dowd,bowled,35,5.4,34,CV Varun
+1512754,2026-02-18,2,Netherlands,India,2,M Levitt,caught,51,7.5,47,HH Pandya
+1512754,2026-02-18,2,Netherlands,India,3,CN Ackermann,caught,94,12.1,73,CV Varun
+1512754,2026-02-18,2,Netherlands,India,4,A Dutt,bowled,94,12.2,74,CV Varun
+1512754,2026-02-18,2,Netherlands,India,5,BFW de Leede,caught,112,14.0,84,S Dube
+1512754,2026-02-18,2,Netherlands,India,6,SA Edwards,bowled,125,15.5,95,JJ Bumrah
+1512754,2026-02-18,2,Netherlands,India,7,ZB Lion-Cachet,caught,172,19.4,118,S Dube
+1512761,2026-02-22,1,South Africa,India,1,Q de Kock,bowled,10,1.5,11,JJ Bumrah
+1512761,2026-02-22,1,South Africa,India,2,AK Markram,caught,12,2.4,16,Arshdeep Singh
+1512761,2026-02-22,1,South Africa,India,3,RD Rickelton,caught,20,4.0,24,JJ Bumrah
+1512761,2026-02-22,1,South Africa,India,4,D Brevis,caught,117,12.2,74,S Dube
+1512761,2026-02-22,1,South Africa,India,5,DA Miller,caught,152,15.4,94,CV Varun
+1512761,2026-02-22,1,South Africa,India,6,M Jansen,caught,158,17.2,104,Arshdeep Singh
+1512761,2026-02-22,1,South Africa,India,7,C Bosch,caught and bowled,167,18.5,113,JJ Bumrah
+1512761,2026-02-22,2,India,South Africa,1,Ishan Kishan,caught,0,0.4,4,AK Markram
+1512761,2026-02-22,2,India,South Africa,2,Tilak Varma,caught,5,1.1,7,M Jansen
+1512761,2026-02-22,2,India,South Africa,3,Abhishek Sharma,caught,26,4.3,27,M Jansen
+1512761,2026-02-22,2,India,South Africa,4,Washington Sundar,caught,43,7.2,44,C Bosch
+1512761,2026-02-22,2,India,South Africa,5,SA Yadav,caught,51,9.1,55,C Bosch
+1512761,2026-02-22,2,India,South Africa,6,HH Pandya,caught,86,14.1,85,KA Maharaj
+1512761,2026-02-22,2,India,South Africa,7,RK Singh,caught,86,14.3,87,KA Maharaj
+1512761,2026-02-22,2,India,South Africa,8,Arshdeep Singh,caught,88,15.0,90,KA Maharaj
+1512761,2026-02-22,2,India,South Africa,9,S Dube,caught,111,18.4,112,M Jansen
+1512761,2026-02-22,2,India,South Africa,10,JJ Bumrah,caught,111,18.5,113,M Jansen
+1512766,2026-02-26,1,India,Zimbabwe,1,SV Samson,caught,48,3.4,22,B Muzarabani
+1512766,2026-02-26,1,India,Zimbabwe,2,Ishan Kishan,caught,120,10.4,64,Sikandar Raza
+1512766,2026-02-26,1,India,Zimbabwe,3,Abhishek Sharma,caught,150,12.5,77,TT Maposa
+1512766,2026-02-26,1,India,Zimbabwe,4,SA Yadav,caught,172,14.5,89,R Ngarava
+1512766,2026-02-26,2,Zimbabwe,India,1,T Marumani,caught,44,6.2,38,AR Patel
+1512766,2026-02-26,2,Zimbabwe,India,2,D Myers,caught,72,9.3,57,CV Varun
+1512766,2026-02-26,2,Zimbabwe,India,3,Sikandar Raza,caught,144,16.2,98,Arshdeep Singh
+1512766,2026-02-26,2,Zimbabwe,India,4,RP Burl,lbw,144,16.4,100,Arshdeep Singh
+1512766,2026-02-26,2,Zimbabwe,India,5,T Munyonga,bowled,162,18.2,110,Arshdeep Singh
+1512766,2026-02-26,2,Zimbabwe,India,6,T Musekiwa,caught,173,19.3,117,S Dube
+1512770,2026-03-01,1,West Indies,India,1,SD Hope,bowled,68,8.5,53,CV Varun
+1512770,2026-03-01,1,West Indies,India,2,SO Hetmyer,caught,102,11.3,69,JJ Bumrah
+1512770,2026-03-01,1,West Indies,India,3,RL Chase,caught,103,11.5,71,JJ Bumrah
+1512770,2026-03-01,1,West Indies,India,4,SE Rutherford,caught,119,14.1,85,HH Pandya
+1512770,2026-03-01,2,India,West Indies,1,Abhishek Sharma,caught,29,3.0,18,AJ Hosein
+1512770,2026-03-01,2,India,West Indies,2,Ishan Kishan,caught,41,4.3,27,JO Holder
+1512770,2026-03-01,2,India,West Indies,3,SA Yadav,caught,99,10.2,62,S Joseph
+1512770,2026-03-01,2,India,West Indies,4,Tilak Varma,caught,141,14.4,88,JO Holder
+1512770,2026-03-01,2,India,West Indies,5,HH Pandya,caught,179,18.2,110,S Joseph
+1512772,2026-03-05,1,India,England,1,Abhishek Sharma,caught,20,2.0,12,WG Jacks
+1512772,2026-03-05,1,India,England,2,Ishan Kishan,caught,117,9.3,57,AU Rashid
+1512772,2026-03-05,1,India,England,3,SV Samson,caught,160,13.1,79,WG Jacks
+1512772,2026-03-05,1,India,England,4,SA Yadav,stumped,190,15.4,94,AU Rashid
+1512772,2026-03-05,1,India,England,5,S Dube,run out,212,17.3,105,SM Curran
+1512772,2026-03-05,1,India,England,6,Tilak Varma,bowled,236,18.5,113,JC Archer
+1512772,2026-03-05,1,India,England,7,HH Pandya,run out,251,19.5,119,WG Jacks
+1512772,2026-03-05,2,England,India,1,PD Salt,caught,13,1.1,7,HH Pandya
+1512772,2026-03-05,2,England,India,2,HC Brook,caught,38,4.1,25,JJ Bumrah
+1512772,2026-03-05,2,England,India,3,JC Buttler,bowled,64,5.5,35,CV Varun
+1512772,2026-03-05,2,England,India,4,T Banton,bowled,95,7.3,45,AR Patel
+1512772,2026-03-05,2,England,India,5,WG Jacks,caught,172,14.0,84,Arshdeep Singh
+1512772,2026-03-05,2,England,India,6,SM Curran,caught,222,18.3,111,HH Pandya
+1512772,2026-03-05,2,England,India,7,JG Bethell,run out,225,19.1,115,S Dube
+1512773,2026-03-08,1,India,New Zealand,1,Abhishek Sharma,caught,98,7.1,43,R Ravindra
+1512773,2026-03-08,1,India,New Zealand,2,SV Samson,caught,203,15.1,91,JDS Neesham
+1512773,2026-03-08,1,India,New Zealand,3,Ishan Kishan,caught,204,15.5,95,JDS Neesham
+1512773,2026-03-08,1,India,New Zealand,4,SA Yadav,caught,204,16.0,96,JDS Neesham
+1512773,2026-03-08,1,India,New Zealand,5,HH Pandya,caught,226,18.2,110,MJ Henry
+1512773,2026-03-08,2,New Zealand,India,1,FH Allen,caught,31,2.4,16,AR Patel
+1512773,2026-03-08,2,New Zealand,India,2,R Ravindra,caught,32,3.1,19,JJ Bumrah
+1512773,2026-03-08,2,New Zealand,India,3,GD Phillips,bowled,47,4.5,29,AR Patel
+1512773,2026-03-08,2,New Zealand,India,4,MS Chapman,bowled,70,7.4,46,HH Pandya
+1512773,2026-03-08,2,New Zealand,India,5,TL Seifert,caught,72,8.1,49,CV Varun
+1512773,2026-03-08,2,New Zealand,India,6,DJ Mitchell,caught,124,12.5,77,AR Patel
+1512773,2026-03-08,2,New Zealand,India,7,JDS Neesham,bowled,141,15.3,93,JJ Bumrah
+1512773,2026-03-08,2,New Zealand,India,8,MJ Henry,bowled,141,15.4,94,JJ Bumrah
+1512773,2026-03-08,2,New Zealand,India,9,MJ Santner,bowled,152,17.3,105,JJ Bumrah
+1512773,2026-03-08,2,New Zealand,India,10,JA Duffy,caught,159,19.0,114,Abhishek Sharma

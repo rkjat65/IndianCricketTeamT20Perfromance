@@ -1,0 +1,10 @@
+match_id,date,venue,opponent,toss_winner,toss_decision,india_batted_first,india_score,india_overs,opp_score,opp_overs,winner,margin,india_won,player_of_match,match_number,stage
+1512721,2026-02-07,"Wankhede Stadium, Mumbai",United States of America,United States of America,field,1,161/9,20.0,132/8,20.0,India,29 runs,1,SA Yadav,3,
+1512736,2026-02-12,"Arun Jaitley Stadium, Delhi",Namibia,Namibia,field,1,209/9,20.0,116/10,18.2,India,93 runs,1,HH Pandya,18,
+1512745,2026-02-15,"R Premadasa Stadium, Colombo",Pakistan,Pakistan,field,1,175/7,20.0,114/10,18.0,India,61 runs,1,Ishan Kishan,27,
+1512754,2026-02-18,"Narendra Modi Stadium, Ahmedabad",Netherlands,India,bat,1,193/6,20.0,176/7,20.0,India,17 runs,1,S Dube,36,
+1512761,2026-02-22,"Narendra Modi Stadium, Ahmedabad",South Africa,South Africa,bat,0,111/10,18.5,187/7,20.0,South Africa,76 runs,0,DA Miller,43,
+1512766,2026-02-26,"MA Chidambaram Stadium, Chepauk, Chennai",Zimbabwe,Zimbabwe,field,1,256/4,20.0,184/6,20.0,India,72 runs,1,HH Pandya,48,
+1512770,2026-03-01,"Eden Gardens, Kolkata",West Indies,India,field,0,199/5,19.2,195/4,20.0,India,5 wickets,1,SV Samson,52,
+1512772,2026-03-05,"Wankhede Stadium, Mumbai",England,England,field,1,253/7,20.0,246/7,20.0,India,7 runs,1,SV Samson,,Semi Final
+1512773,2026-03-08,"Narendra Modi Stadium, Ahmedabad",New Zealand,New Zealand,field,1,255/5,20.0,159/10,19.0,India,96 runs,1,JJ Bumrah,,Final

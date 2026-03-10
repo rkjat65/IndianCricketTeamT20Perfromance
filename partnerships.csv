@@ -1,0 +1,141 @@
+match_id,date,innings,batting_team,bowling_team,batter1,batter2,runs,balls,wicket_fell,partnership_number,run_rate
+1512721,2026-02-07,1,India,United States of America,Abhishek Sharma,Ishan Kishan,8,8,1,1,6.0
+1512721,2026-02-07,1,India,United States of America,Ishan Kishan,Tilak Varma,37,24,1,2,9.25
+1512721,2026-02-07,1,India,United States of America,SA Yadav,Tilak Varma,1,3,1,3,2.0
+1512721,2026-02-07,1,India,United States of America,S Dube,SA Yadav,0,1,1,4,0.0
+1512721,2026-02-07,1,India,United States of America,RK Singh,SA Yadav,26,34,1,5,4.59
+1512721,2026-02-07,1,India,United States of America,HH Pandya,SA Yadav,5,6,1,6,5.0
+1512721,2026-02-07,1,India,United States of America,AR Patel,SA Yadav,41,24,1,7,10.25
+1512721,2026-02-07,1,India,United States of America,Arshdeep Singh,SA Yadav,22,14,1,8,9.43
+1512721,2026-02-07,1,India,United States of America,CV Varun,SA Yadav,21,6,1,9,21.0
+1512721,2026-02-07,2,United States of America,India,AGS Gous,SR Mukkamalla,8,10,1,1,4.8
+1512721,2026-02-07,2,United States of America,India,MD Patel,SR Mukkamalla,3,3,1,2,6.0
+1512721,2026-02-07,2,United States of America,India,Milind Kumar,SR Mukkamalla,2,7,1,3,1.71
+1512721,2026-02-07,2,United States of America,India,Milind Kumar,SP Krishnamurthi,58,52,1,4,6.69
+1512721,2026-02-07,2,United States of America,India,SP Krishnamurthi,Shubham Ranjane,27,20,1,5,8.1
+1512721,2026-02-07,2,United States of America,India,Harmeet Singh,Shubham Ranjane,0,1,1,6,0.0
+1512721,2026-02-07,2,United States of America,India,Mohammad Mohsin,Shubham Ranjane,12,13,1,7,5.54
+1512721,2026-02-07,2,United States of America,India,SC van Schalkwyk,Shubham Ranjane,22,14,1,8,9.43
+1512736,2026-02-12,1,India,Namibia,Ishan Kishan,SV Samson,25,12,1,1,12.5
+1512736,2026-02-12,1,India,Namibia,Ishan Kishan,Tilak Varma,79,31,1,2,15.29
+1512736,2026-02-12,1,India,Namibia,SA Yadav,Tilak Varma,16,18,1,3,5.33
+1512736,2026-02-12,1,India,Namibia,HH Pandya,Tilak Varma,4,10,1,4,2.4
+1512736,2026-02-12,1,India,Namibia,HH Pandya,S Dube,81,39,1,5,12.46
+1512736,2026-02-12,1,India,Namibia,RK Singh,S Dube,0,1,1,6,0.0
+1512736,2026-02-12,1,India,Namibia,AR Patel,RK Singh,1,3,1,7,2.0
+1512736,2026-02-12,1,India,Namibia,CV Varun,RK Singh,0,3,1,8,0.0
+1512736,2026-02-12,1,India,Namibia,Arshdeep Singh,CV Varun,3,3,1,9,6.0
+1512736,2026-02-12,2,Namibia,India,JN Frylinck,L Steenkamp,33,22,1,1,9.0
+1512736,2026-02-12,2,Namibia,India,JN Loftie-Eaton,L Steenkamp,34,21,1,2,9.71
+1512736,2026-02-12,2,Namibia,India,JN Loftie-Eaton,MG Erasmus,19,13,1,3,8.77
+1512736,2026-02-12,2,Namibia,India,JJ Smit,MG Erasmus,0,2,1,4,0.0
+1512736,2026-02-12,2,Namibia,India,MG Erasmus,ZE Green,2,3,1,5,4.0
+1512736,2026-02-12,2,Namibia,India,MB Kruger,ZE Green,6,14,1,6,2.57
+1512736,2026-02-12,2,Namibia,India,R Trumpelmann,ZE Green,17,25,1,7,4.08
+1512736,2026-02-12,2,Namibia,India,BM Scholtz,ZE Green,5,5,1,8,6.0
+1512736,2026-02-12,2,Namibia,India,B Shikongo,ZE Green,0,1,1,9,0.0
+1512736,2026-02-12,2,Namibia,India,M Heingo,ZE Green,0,4,1,10,0.0
+1512745,2026-02-15,1,India,Pakistan,Abhishek Sharma,Ishan Kishan,1,6,1,1,1.0
+1512745,2026-02-15,1,India,Pakistan,Ishan Kishan,Tilak Varma,87,46,1,2,11.35
+1512745,2026-02-15,1,India,Pakistan,SA Yadav,Tilak Varma,38,34,1,3,6.71
+1512745,2026-02-15,1,India,Pakistan,HH Pandya,SA Yadav,0,1,1,4,0.0
+1512745,2026-02-15,1,India,Pakistan,S Dube,SA Yadav,33,26,1,5,7.62
+1512745,2026-02-15,1,India,Pakistan,RK Singh,S Dube,16,6,1,6,16.0
+1512745,2026-02-15,1,India,Pakistan,AR Patel,RK Singh,0,1,1,7,0.0
+1512745,2026-02-15,2,Pakistan,India,Sahibzada Farhan,Saim Ayub,0,4,1,1,0.0
+1512745,2026-02-15,2,Pakistan,India,Agha Salman,Saim Ayub,6,4,1,2,9.0
+1512745,2026-02-15,2,Pakistan,India,Agha Salman,Babar Azam,7,4,1,3,10.5
+1512745,2026-02-15,2,Pakistan,India,Babar Azam,Usman Khan,21,17,1,4,7.41
+1512745,2026-02-15,2,Pakistan,India,Shadab Khan,Usman Khan,39,35,1,5,6.69
+1512745,2026-02-15,2,Pakistan,India,Mohammad Nawaz,Shadab Khan,5,6,1,6,5.0
+1512745,2026-02-15,2,Pakistan,India,Faheem Ashraf,Shadab Khan,0,3,1,7,0.0
+1512745,2026-02-15,2,Pakistan,India,Faheem Ashraf,Shaheen Shah Afridi,19,20,1,8,5.7
+1512745,2026-02-15,2,Pakistan,India,Abrar Ahmed,Shaheen Shah Afridi,0,1,1,9,0.0
+1512745,2026-02-15,2,Pakistan,India,Shaheen Shah Afridi,Usman Tariq,17,14,1,10,7.29
+1512754,2026-02-18,1,India,Netherlands,Abhishek Sharma,Ishan Kishan,0,3,1,1,0.0
+1512754,2026-02-18,1,India,Netherlands,Ishan Kishan,Tilak Varma,39,23,1,2,10.17
+1512754,2026-02-18,1,India,Netherlands,SA Yadav,Tilak Varma,30,28,1,3,6.43
+1512754,2026-02-18,1,India,Netherlands,S Dube,SA Yadav,41,27,1,4,9.11
+1512754,2026-02-18,1,India,Netherlands,HH Pandya,S Dube,76,35,1,5,13.03
+1512754,2026-02-18,1,India,Netherlands,HH Pandya,RK Singh,7,4,1,6,10.5
+1512754,2026-02-18,2,Netherlands,India,M Levitt,MP O'Dowd,35,34,1,1,6.18
+1512754,2026-02-18,2,Netherlands,India,BFW de Leede,M Levitt,16,13,1,2,7.38
+1512754,2026-02-18,2,Netherlands,India,BFW de Leede,CN Ackermann,43,26,1,3,9.92
+1512754,2026-02-18,2,Netherlands,India,A Dutt,BFW de Leede,0,1,1,4,0.0
+1512754,2026-02-18,2,Netherlands,India,BFW de Leede,SA Edwards,18,10,1,5,10.8
+1512754,2026-02-18,2,Netherlands,India,SA Edwards,ZB Lion-Cachet,13,11,1,6,7.09
+1512754,2026-02-18,2,Netherlands,India,NRJ Croes,ZB Lion-Cachet,47,23,1,7,12.26
+1512754,2026-02-18,2,Netherlands,India,LV van Beek,NRJ Croes,4,2,0,8,12.0
+1512761,2026-02-22,1,South Africa,India,AK Markram,Q de Kock,10,11,1,1,5.45
+1512761,2026-02-22,1,South Africa,India,AK Markram,RD Rickelton,2,5,1,2,2.4
+1512761,2026-02-22,1,South Africa,India,D Brevis,RD Rickelton,8,8,1,3,6.0
+1512761,2026-02-22,1,South Africa,India,D Brevis,DA Miller,97,50,1,4,11.64
+1512761,2026-02-22,1,South Africa,India,DA Miller,T Stubbs,35,20,1,5,10.5
+1512761,2026-02-22,1,South Africa,India,M Jansen,T Stubbs,6,10,1,6,3.6
+1512761,2026-02-22,1,South Africa,India,C Bosch,T Stubbs,9,9,1,7,6.0
+1512761,2026-02-22,1,South Africa,India,K Rabada,T Stubbs,20,7,0,8,17.14
+1512761,2026-02-22,2,India,South Africa,Abhishek Sharma,Ishan Kishan,0,4,1,1,0.0
+1512761,2026-02-22,2,India,South Africa,Abhishek Sharma,Tilak Varma,5,3,1,2,10.0
+1512761,2026-02-22,2,India,South Africa,Abhishek Sharma,SA Yadav,21,20,1,3,6.3
+1512761,2026-02-22,2,India,South Africa,SA Yadav,Washington Sundar,17,17,1,4,6.0
+1512761,2026-02-22,2,India,South Africa,S Dube,SA Yadav,8,11,1,5,4.36
+1512761,2026-02-22,2,India,South Africa,HH Pandya,S Dube,35,30,1,6,7.0
+1512761,2026-02-22,2,India,South Africa,RK Singh,S Dube,0,2,1,7,0.0
+1512761,2026-02-22,2,India,South Africa,Arshdeep Singh,S Dube,2,3,1,8,4.0
+1512761,2026-02-22,2,India,South Africa,CV Varun,S Dube,23,22,1,9,6.27
+1512761,2026-02-22,2,India,South Africa,CV Varun,JJ Bumrah,0,1,1,10,0.0
+1512766,2026-02-26,1,India,Zimbabwe,Abhishek Sharma,SV Samson,48,22,1,1,13.09
+1512766,2026-02-26,1,India,Zimbabwe,Abhishek Sharma,Ishan Kishan,72,42,1,2,10.29
+1512766,2026-02-26,1,India,Zimbabwe,Abhishek Sharma,SA Yadav,30,13,1,3,13.85
+1512766,2026-02-26,1,India,Zimbabwe,HH Pandya,SA Yadav,22,12,1,4,11.0
+1512766,2026-02-26,1,India,Zimbabwe,HH Pandya,Tilak Varma,84,31,0,5,16.26
+1512766,2026-02-26,2,Zimbabwe,India,BJ Bennett,T Marumani,44,38,1,1,6.95
+1512766,2026-02-26,2,Zimbabwe,India,BJ Bennett,D Myers,28,19,1,2,8.84
+1512766,2026-02-26,2,Zimbabwe,India,BJ Bennett,Sikandar Raza,72,41,1,3,10.54
+1512766,2026-02-26,2,Zimbabwe,India,BJ Bennett,RP Burl,0,2,1,4,0.0
+1512766,2026-02-26,2,Zimbabwe,India,BJ Bennett,T Munyonga,18,10,1,5,10.8
+1512766,2026-02-26,2,Zimbabwe,India,BJ Bennett,T Musekiwa,11,7,1,6,9.43
+1512766,2026-02-26,2,Zimbabwe,India,B Evans,BJ Bennett,11,3,0,7,22.0
+1512770,2026-03-01,1,West Indies,India,RL Chase,SD Hope,68,53,1,1,7.7
+1512770,2026-03-01,1,West Indies,India,RL Chase,SO Hetmyer,34,16,1,2,12.75
+1512770,2026-03-01,1,West Indies,India,RL Chase,SE Rutherford,1,2,1,3,3.0
+1512770,2026-03-01,1,West Indies,India,R Powell,SE Rutherford,16,14,1,4,6.86
+1512770,2026-03-01,1,West Indies,India,JO Holder,R Powell,76,35,0,5,13.03
+1512770,2026-03-01,2,India,West Indies,Abhishek Sharma,SV Samson,29,18,1,1,9.67
+1512770,2026-03-01,2,India,West Indies,Ishan Kishan,SV Samson,12,9,1,2,8.0
+1512770,2026-03-01,2,India,West Indies,SA Yadav,SV Samson,58,35,1,3,9.94
+1512770,2026-03-01,2,India,West Indies,SV Samson,Tilak Varma,42,26,1,4,9.69
+1512770,2026-03-01,2,India,West Indies,HH Pandya,SV Samson,38,22,1,5,10.36
+1512770,2026-03-01,2,India,West Indies,S Dube,SV Samson,20,6,0,6,20.0
+1512772,2026-03-05,1,India,England,Abhishek Sharma,SV Samson,20,12,1,1,10.0
+1512772,2026-03-05,1,India,England,Ishan Kishan,SV Samson,97,45,1,2,12.93
+1512772,2026-03-05,1,India,England,S Dube,SV Samson,43,22,1,3,11.73
+1512772,2026-03-05,1,India,England,S Dube,SA Yadav,30,15,1,4,12.0
+1512772,2026-03-05,1,India,England,HH Pandya,S Dube,22,11,1,5,12.0
+1512772,2026-03-05,1,India,England,HH Pandya,Tilak Varma,24,8,1,6,18.0
+1512772,2026-03-05,1,India,England,AR Patel,HH Pandya,15,6,1,7,15.0
+1512772,2026-03-05,1,India,England,AR Patel,CV Varun,2,1,0,8,12.0
+1512772,2026-03-05,2,England,India,JC Buttler,PD Salt,13,7,1,1,11.14
+1512772,2026-03-05,2,England,India,HC Brook,JC Buttler,25,18,1,2,8.33
+1512772,2026-03-05,2,England,India,JC Buttler,JG Bethell,26,10,1,3,15.6
+1512772,2026-03-05,2,England,India,JG Bethell,T Banton,31,10,1,4,18.6
+1512772,2026-03-05,2,England,India,JG Bethell,WG Jacks,77,39,1,5,11.85
+1512772,2026-03-05,2,England,India,JG Bethell,SM Curran,50,27,1,6,11.11
+1512772,2026-03-05,2,England,India,J Overton,JG Bethell,3,4,1,7,4.5
+1512772,2026-03-05,2,England,India,J Overton,JC Archer,21,5,0,8,25.2
+1512773,2026-03-08,1,India,New Zealand,Abhishek Sharma,SV Samson,98,43,1,1,13.67
+1512773,2026-03-08,1,India,New Zealand,Ishan Kishan,SV Samson,105,48,1,2,13.12
+1512773,2026-03-08,1,India,New Zealand,HH Pandya,Ishan Kishan,1,4,1,3,1.5
+1512773,2026-03-08,1,India,New Zealand,HH Pandya,SA Yadav,0,1,1,4,0.0
+1512773,2026-03-08,1,India,New Zealand,HH Pandya,Tilak Varma,22,14,1,5,9.43
+1512773,2026-03-08,1,India,New Zealand,S Dube,Tilak Varma,29,10,0,6,17.4
+1512773,2026-03-08,2,New Zealand,India,FH Allen,TL Seifert,31,16,1,1,11.62
+1512773,2026-03-08,2,New Zealand,India,R Ravindra,TL Seifert,1,3,1,2,2.0
+1512773,2026-03-08,2,New Zealand,India,GD Phillips,TL Seifert,15,10,1,3,9.0
+1512773,2026-03-08,2,New Zealand,India,MS Chapman,TL Seifert,23,17,1,4,8.12
+1512773,2026-03-08,2,New Zealand,India,DJ Mitchell,TL Seifert,2,3,1,5,4.0
+1512773,2026-03-08,2,New Zealand,India,DJ Mitchell,MJ Santner,52,28,1,6,11.14
+1512773,2026-03-08,2,New Zealand,India,JDS Neesham,MJ Santner,17,16,1,7,6.38
+1512773,2026-03-08,2,New Zealand,India,MJ Henry,MJ Santner,0,1,1,8,0.0
+1512773,2026-03-08,2,New Zealand,India,LH Ferguson,MJ Santner,11,11,1,9,6.0
+1512773,2026-03-08,2,New Zealand,India,JA Duffy,LH Ferguson,7,9,1,10,4.67

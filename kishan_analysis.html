@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>IK Kishan — T20 World Cup 2026 Analysis</title>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/chartjs-plugin-datalabels@2.2.0"></script>
+<style>
+
+:root {
+  --bg: #0f172a; --card: #1e293b; --card2: #334155;
+  --text: #e2e8f0; --text2: #94a3b8; --accent: #3b82f6;
+  --green: #22c55e; --red: #ef4444; --orange: #f59e0b;
+  --purple: #a855f7; --cyan: #06b6d4; --pink: #ec4899;
+  --india-blue: #1e40af; --india-orange: #ea580c;
+  --gold: #fbbf24;
+}
+* { margin:0; padding:0; box-sizing:border-box; }
+body { font-family: 'Segoe UI',system-ui,sans-serif; background:var(--bg); color:var(--text); line-height:1.5; }
+.container { max-width:1400px; margin:0 auto; padding:20px; }
+.header { text-align:center; padding:30px 0 24px; border-bottom:2px solid var(--india-blue); margin-bottom:30px; }
+.player-hero { display:flex; align-items:center; justify-content:center; gap:20px; flex-wrap:wrap; }
+.player-avatar { width:72px; height:72px; border-radius:50%; display:flex; align-items:center; justify-content:center; font-size:2rem; font-weight:800; color:#fff; flex-shrink:0; }
+.player-info h1 { font-size:2.4rem; font-weight:800; background:linear-gradient(135deg,#ff9933,#fff,#138808); -webkit-background-clip:text; -webkit-text-fill-color:transparent; background-clip:text; text-align:left; }
+.player-info .subtitle { color:var(--text2); font-size:0.95rem; display:flex; gap:12px; flex-wrap:wrap; margin-top:4px; }
+.badge-role { background:var(--india-orange); color:#fff; font-size:0.72rem; padding:2px 10px; border-radius:20px; font-weight:600; letter-spacing:0.5px; }
+.badge-potm { background:var(--gold); color:#000; font-size:0.72rem; padding:2px 10px; border-radius:20px; font-weight:700; letter-spacing:0.5px; }
+.kpi-row { display:grid; grid-template-columns:repeat(auto-fit,minmax(140px,1fr)); gap:14px; margin-bottom:28px; }
+.kpi { background:var(--card); border-radius:12px; padding:18px 14px; text-align:center; border-left:4px solid var(--accent); transition:transform 0.2s; }
+.kpi:hover { transform:translateY(-2px); }
+.kpi .value { font-size:2rem; font-weight:700; color:var(--accent); font-variant-numeric:tabular-nums; }
+.kpi .label { font-size:0.72rem; color:var(--text2); text-transform:uppercase; letter-spacing:1px; margin-top:4px; }
+.kpi.green { border-left-color:var(--green); } .kpi.green .value { color:var(--green); }
+.kpi.orange { border-left-color:var(--orange); } .kpi.orange .value { color:var(--orange); }
+.kpi.purple { border-left-color:var(--purple); } .kpi.purple .value { color:var(--purple); }
+.kpi.cyan { border-left-color:var(--cyan); } .kpi.cyan .value { color:var(--cyan); }
+.kpi.pink { border-left-color:var(--pink); } .kpi.pink .value { color:var(--pink); }
+.kpi.red { border-left-color:var(--red); } .kpi.red .value { color:var(--red); }
+.kpi.gold { border-left-color:var(--gold); } .kpi.gold .value { color:var(--gold); }
+.section { margin-bottom:34px; }
+.section-title { font-size:1.2rem; font-weight:700; margin-bottom:15px; padding-bottom:8px; border-bottom:1px solid var(--card2); display:flex; align-items:center; gap:10px; }
+.section-title .badge { background:var(--accent); color:#fff; font-size:0.68rem; padding:2px 8px; border-radius:20px; }
+.section-title .badge.orange { background:var(--india-orange); }
+.section-title .badge.green { background:var(--green); color:#000; }
+.section-title .badge.purple { background:var(--purple); }
+.grid-2 { display:grid; grid-template-columns:1fr 1fr; gap:20px; }
+.grid-3 { display:grid; grid-template-columns:1fr 1fr 1fr; gap:20px; }
+@media(max-width:1000px) { .grid-3 { grid-template-columns:1fr 1fr; } }
+@media(max-width:650px) { .grid-2,.grid-3 { grid-template-columns:1fr; } }
+.card { background:var(--card); border-radius:12px; padding:20px; }
+.card h3 { font-size:0.92rem; color:var(--text2); margin-bottom:14px; text-transform:uppercase; letter-spacing:0.5px; font-weight:600; }
+.chart-container { position:relative; height:280px; }
+.chart-container.tall { height:340px; }
+table { width:100%; border-collapse:collapse; font-size:0.82rem; }
+th { background:var(--card2); color:var(--text2); padding:9px 8px; text-align:left; font-weight:600; text-transform:uppercase; font-size:0.68rem; letter-spacing:0.5px; }
+td { padding:8px 8px; border-bottom:1px solid rgba(255,255,255,0.05); }
+tr:last-child td { border-bottom:none; }
+tr:hover td { background:rgba(59,130,246,0.07); }
+.num { text-align:right; font-variant-numeric:tabular-nums; }
+.highlight { color:var(--accent); font-weight:700; }
+.good { color:var(--green); font-weight:600; }
+.bad { color:var(--red); font-weight:600; }
+.warn { color:var(--orange); font-weight:600; }
+.gold-text { color:var(--gold); font-weight:700; }
+.muted { color:var(--text2); }
+.table-wrap { border-radius:8px; overflow:hidden; border:1px solid var(--card2); }
+.match-list { display:flex; flex-direction:column; gap:10px; }
+.match-card { background:var(--card); border-radius:12px; padding:14px 18px; display:grid; grid-template-columns:auto 1fr auto; align-items:center; gap:16px; border-left:4px solid var(--green); position:relative; overflow:hidden; }
+.match-card.loss { border-left-color:var(--red); }
+.match-card.dnb { border-left-color:var(--card2); opacity:0.7; }
+.match-card.final-match { border-left-color:var(--gold); box-shadow:0 0 12px rgba(251,191,36,0.2); }
+.match-card.semi-match { border-left-color:var(--purple); box-shadow:0 0 12px rgba(168,85,247,0.2); }
+.match-badge { position:absolute; top:6px; right:12px; font-size:0.62rem; font-weight:700; padding:2px 6px; border-radius:4px; }
+.badge-final { background:var(--gold); color:#000; }
+.badge-semi { background:var(--purple); color:#fff; }
+.badge-potm-match { background:rgba(251,191,36,0.2); color:var(--gold); border:1px solid var(--gold); }
+.match-date { font-size:0.75rem; color:var(--text2); width:56px; text-align:center; }
+.match-date .day { font-size:1.1rem; font-weight:700; color:var(--text); }
+.match-date .mon { text-transform:uppercase; letter-spacing:1px; }
+.match-body .opp { font-weight:600; font-size:0.9rem; }
+.match-body .venue { color:var(--text2); font-size:0.75rem; margin-top:2px; }
+.match-body .dismissal { color:var(--text2); font-size:0.75rem; margin-top:4px; font-style:italic; }
+.match-score-block { text-align:right; min-width:80px; }
+.match-score-block .runs { font-size:1.6rem; font-weight:800; color:var(--accent); }
+.match-score-block .runs.dnb-text { font-size:1rem; color:var(--text2); font-weight:400; }
+.match-score-block .meta { color:var(--text2); font-size:0.75rem; }
+.match-score-block .sr { font-size:0.8rem; margin-top:2px; }
+.phase-row { display:flex; gap:4px; margin-top:8px; align-items:center; flex-wrap:wrap; }
+.phase-chip { font-size:0.65rem; font-weight:600; padding:2px 6px; border-radius:4px; }
+.phase-chip.pp { background:rgba(59,130,246,0.2); color:#93c5fd; }
+.phase-chip.mid { background:rgba(168,85,247,0.2); color:#d8b4fe; }
+.phase-chip.death { background:rgba(239,68,68,0.2); color:#fca5a5; }
+.bowl-card { background:var(--card); border-radius:12px; padding:14px 18px; display:grid; grid-template-columns:auto 1fr auto; align-items:center; gap:16px; border-left:4px solid var(--purple); margin-bottom:10px; }
+.bowl-card.good-spell { border-left-color:var(--green); }
+.bowl-card.bad-spell { border-left-color:var(--red); }
+.bowl-card.dnb-spell { border-left-color:var(--card2); opacity:0.6; }
+.insight { background:linear-gradient(135deg,rgba(59,130,246,0.12),rgba(168,85,247,0.08)); border:1px solid rgba(59,130,246,0.25); border-radius:10px; padding:14px 18px; margin-bottom:12px; }
+.insight .icon { font-size:1.2rem; display:inline-block; margin-right:6px; }
+.insight strong { color:var(--accent); }
+.mini-stat-row { display:flex; justify-content:space-between; align-items:center; padding:7px 0; border-bottom:1px solid rgba(255,255,255,0.04); }
+.mini-stat-row:last-child { border-bottom:none; }
+.mini-stat-row .lbl { color:var(--text2); font-size:0.82rem; }
+.mini-stat-row .val { font-weight:600; font-size:0.82rem; }
+.prog-bar { height:8px; border-radius:4px; background:var(--card2); overflow:hidden; margin-top:6px; }
+.prog-bar-fill { height:100%; border-radius:4px; }
+.download-btn { display:inline-block; margin-top:10px; padding:6px 14px; background:rgba(59,130,246,0.15); border:1px solid rgba(59,130,246,0.4); border-radius:8px; color:#93c5fd; font-size:0.75rem; cursor:pointer; transition:all 0.2s; }
+.download-btn:hover { background:rgba(59,130,246,0.3); }
+footer { text-align:center; padding:28px 0; color:var(--text2); font-size:0.78rem; border-top:1px solid var(--card2); margin-top:30px; }
+.back-link { display:inline-block; margin-bottom:20px; color:var(--accent); font-size:0.85rem; text-decoration:none; }
+.back-link:hover { text-decoration:underline; }
+
+</style>
+</head>
+<body>
+<div class="container">
+<a class="back-link" href="dashboard.html">← Back to Dashboard</a>
+
+<div class="header">
+  <div class="player-hero">
+    <div class="player-avatar" style="background:linear-gradient(135deg,#fbbf24,#ea580c);">IK</div>
+    <div class="player-info">
+      <h1>Ishan Kishan</h1>
+      <div class="subtitle">
+        <span>🇮🇳 India</span>
+        <span class="badge-role">WK-BATTER</span>
+        <span class="badge-potm">★ 1× Player of the Match (PAK)</span>
+        <span style="color:var(--text2);">🏆 T20 World Cup 2026 Champions &bull; Feb 7 – Mar 8, 2026</span>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="kpi-row">
+  <div class="kpi gold"><div class="value">317</div><div class="label">Total Runs</div></div>
+  <div class="kpi green"><div class="value">35.22</div><div class="label">Average</div></div>
+  <div class="kpi purple"><div class="value">193.29</div><div class="label">Strike Rate</div></div>
+  <div class="kpi orange"><div class="value">77</div><div class="label">High Score</div></div>
+  <div class="kpi cyan"><div class="value">18</div><div class="label">Sixes Hit</div></div>
+  <div class="kpi "><div class="value">33</div><div class="label">Fours Hit</div></div>
+  <div class="kpi pink"><div class="value">9</div><div class="label">Innings</div></div>
+  <div class="kpi red"><div class="value">6</div><div class="label">WK Dismissals</div></div>
+</div>
+<div class="section"><div class="section-title">🔥 Social Hype — Fire Stats</div>
+<div class="insight"><span class="icon">🔥</span><strong>77 vs Pakistan</strong> — the most decisive innings of the Super 8s. Took Pakistan apart ball by ball.</div>
+<div class="insight"><span class="icon">⚡</span>Strike rate of <strong>193.29</strong> across 9 innings — more consistent than Samson, scoring in every game.</div>
+<div class="insight"><span class="icon">🏏</span><strong>54 in the Final</strong> vs New Zealand — showed up on the grandest stage.</div>
+<div class="insight"><span class="icon">👊</span><strong>317 runs in 9 innings</strong> — the tournament's most prolific WK-batter. Scored in 8 of 9 games.</div>
+</div>
+<div class="section">
+  <div class="section-title">📅 Match-by-Match Batting <span class="badge orange">9 Innings</span></div>
+  <div class="grid-2"><div class="match-list"><div class="match-card">
+  
+  <div class="match-date"><div class="day">07</div><div class="mon">Feb</div></div>
+  <div class="match-body">
+    <div class="opp">vs United States of America</div>
+    <div class="venue">Wankhede Stadium, Mumbai &bull; India won by 29 runs</div>
+    <div class="dismissal">caught</div>
+    <div class="phase-row"><span class="phase-chip pp">PP: 20(16)</span></div>
+  </div>
+  <div class="match-score-block">
+    <div class="runs warn">20</div>
+    <div class="meta">(16) &bull; 4s:1 &bull; 6s:2</div>
+    <div class="sr warn">SR 125.0</div>
+  </div>
+</div><div class="match-card">
+  
+  <div class="match-date"><div class="day">12</div><div class="mon">Feb</div></div>
+  <div class="match-body">
+    <div class="opp">vs Namibia</div>
+    <div class="venue">Arun Jaitley Stadium, Delhi &bull; India won by 93 runs</div>
+    <div class="dismissal">caught</div>
+    <div class="phase-row"><span class="phase-chip pp">PP: 50(20)</span><span class="phase-chip mid">Mid: 11(4)</span></div>
+  </div>
+  <div class="match-score-block">
+    <div class="runs gold-text">61</div>
+    <div class="meta">(24) &bull; 4s:6 &bull; 6s:5</div>
+    <div class="sr gold-text">SR 254.2</div>
+  </div>
+</div><div class="match-card">
+  <span class="match-badge badge-potm-match">★ POTM</span>
+  <div class="match-date"><div class="day">15</div><div class="mon">Feb</div></div>
+  <div class="match-body">
+    <div class="opp">vs Pakistan</div>
+    <div class="venue">R Premadasa Stadium, Colombo &bull; India won by 61 runs</div>
+    <div class="dismissal">bowled</div>
+    <div class="phase-row"><span class="phase-chip pp">PP: 42(25)</span><span class="phase-chip mid">Mid: 35(15)</span></div>
+  </div>
+  <div class="match-score-block">
+    <div class="runs gold-text">77</div>
+    <div class="meta">(40) &bull; 4s:10 &bull; 6s:3</div>
+    <div class="sr gold-text">SR 192.5</div>
+  </div>
+</div><div class="match-card">
+  
+  <div class="match-date"><div class="day">18</div><div class="mon">Feb</div></div>
+  <div class="match-body">
+    <div class="opp">vs Netherlands</div>
+    <div class="venue">Narendra Modi Stadium, Ahmedabad &bull; India won by 17 runs</div>
+    <div class="dismissal">bowled</div>
+    <div class="phase-row"><span class="phase-chip pp">PP: 18(7)</span></div>
+  </div>
+  <div class="match-score-block">
+    <div class="runs warn">18</div>
+    <div class="meta">(7) &bull; 4s:2 &bull; 6s:1</div>
+    <div class="sr gold-text">SR 257.1</div>
+  </div>
+</div><div class="match-card loss">
+  
+  <div class="match-date"><div class="day">22</div><div class="mon">Feb</div></div>
+  <div class="match-body">
+    <div class="opp">vs South Africa</div>
+    <div class="venue">Narendra Modi Stadium, Ahmedabad &bull; SA won by 76 runs</div>
+    <div class="dismissal">caught</div>
+    <div class="phase-row"><span class="phase-chip pp">PP: 0(4)</span></div>
+  </div>
+  <div class="match-score-block">
+    <div class="runs bad">0</div>
+    <div class="meta">(4) &bull; 4s:0 &bull; 6s:0</div>
+    <div class="sr bad">SR 0.0</div>
+  </div>
+</div></div><div class="match-list"><div class="match-card">
+  
+  <div class="match-date"><div class="day">26</div><div class="mon">Feb</div></div>
+  <div class="match-body">
+    <div class="opp">vs Zimbabwe</div>
+    <div class="venue">MA Chidambaram Stadium, Chennai &bull; India won by 72 runs</div>
+    <div class="dismissal">caught</div>
+    <div class="phase-row"><span class="phase-chip pp">PP: 15(9)</span><span class="phase-chip mid">Mid: 23(15)</span></div>
+  </div>
+  <div class="match-score-block">
+    <div class="runs good">38</div>
+    <div class="meta">(24) &bull; 4s:4 &bull; 6s:1</div>
+    <div class="sr good">SR 158.3</div>
+  </div>
+</div><div class="match-card">
+  
+  <div class="match-date"><div class="day">01</div><div class="mon">Mar</div></div>
+  <div class="match-body">
+    <div class="opp">vs West Indies</div>
+    <div class="venue">Eden Gardens, Kolkata &bull; India won by 4 runs</div>
+    <div class="dismissal">caught</div>
+    <div class="phase-row"><span class="phase-chip pp">PP: 10(6)</span></div>
+  </div>
+  <div class="match-score-block">
+    <div class="runs warn">10</div>
+    <div class="meta">(6) &bull; 4s:2 &bull; 6s:0</div>
+    <div class="sr good">SR 166.7</div>
+  </div>
+</div><div class="match-card semi-match">
+  <span class="match-badge badge-semi">★ SEMI FINAL</span>
+  <div class="match-date"><div class="day">05</div><div class="mon">Mar</div></div>
+  <div class="match-body">
+    <div class="opp">vs England</div>
+    <div class="venue">Wankhede Stadium, Mumbai &bull; India won by 7 runs</div>
+    <div class="dismissal">caught</div>
+    <div class="phase-row"><span class="phase-chip pp">PP: 16(9)</span><span class="phase-chip mid">Mid: 23(9)</span></div>
+  </div>
+  <div class="match-score-block">
+    <div class="runs good">39</div>
+    <div class="meta">(18) &bull; 4s:4 &bull; 6s:2</div>
+    <div class="sr gold-text">SR 216.7</div>
+  </div>
+</div><div class="match-card final-match">
+  <span class="match-badge badge-final">🏆 FINAL</span>
+  <div class="match-date"><div class="day">08</div><div class="mon">Mar</div></div>
+  <div class="match-body">
+    <div class="opp">vs New Zealand</div>
+    <div class="venue">Narendra Modi Stadium, Ahmedabad &bull; India won by 96 runs</div>
+    <div class="dismissal">caught</div>
+    <div class="phase-row"><span class="phase-chip mid">Mid: 54(24)</span></div>
+  </div>
+  <div class="match-score-block">
+    <div class="runs gold-text">54</div>
+    <div class="meta">(25) &bull; 4s:4 &bull; 6s:4</div>
+    <div class="sr gold-text">SR 216.0</div>
+  </div>
+</div></div></div>
+</div><div class="section">
+  <div class="section-title">📊 Batting Charts</div>
+  <div class="grid-2">
+    <div class="card">
+  <h3>Runs Per Match</h3>
+  <div class="chart-container" style="height:280px;">
+    <canvas id="chartRuns"></canvas>
+  </div>
+  
+  <button class="download-btn" onclick="downloadChart('chartRuns','chartRuns')">📥 Download Chart</button>
+</div>
+
+    <div class="card">
+  <h3>Phase-wise Performance</h3>
+  <div class="chart-container" style="height:280px;">
+    <canvas id="chartPhase"></canvas>
+  </div>
+  
+  <button class="download-btn" onclick="downloadChart('chartPhase','chartPhase')">📥 Download Chart</button>
+</div>
+
+  </div>
+  <div class="grid-2" style="margin-top:20px;">
+    <div class="card">
+  <h3>Boundary Distribution</h3>
+  <div class="chart-container" style="height:280px;">
+    <canvas id="chartBoundary"></canvas>
+  </div>
+  
+  <button class="download-btn" onclick="downloadChart('chartBoundary','chartBoundary')">📥 Download Chart</button>
+</div>
+
+    <div class="card">
+  <h3>Shot Profile</h3>
+  <div class="chart-container" style="height:280px;">
+    <canvas id="chartShots"></canvas>
+  </div>
+  
+  <button class="download-btn" onclick="downloadChart('chartShots','chartShots')">📥 Download Chart</button>
+</div>
+
+  </div>
+</div><div class="section">
+  <div class="section-title">⚡ Phase Deep Dive</div>
+  <div class="grid-3">
+    <div class="card" style="border-top:3px solid #3b82f6;">
+      <h3>Powerplay (Ov 1-6)</h3>
+      <div class="mini-stat-row"><span class="lbl">Runs</span><span class="val highlight">161</span></div>
+      <div class="mini-stat-row"><span class="lbl">Balls</span><span class="val">71</span></div>
+      <div class="mini-stat-row"><span class="lbl">Strike Rate</span><span class="val good">226.8</span></div>
+    </div>
+    <div class="card" style="border-top:3px solid #8b5cf6;">
+      <h3>Middle Overs (Ov 7-15)</h3>
+      <div class="mini-stat-row"><span class="lbl">Runs</span><span class="val highlight">146</span></div>
+      <div class="mini-stat-row"><span class="lbl">Balls</span><span class="val">69</span></div>
+      <div class="mini-stat-row"><span class="lbl">Strike Rate</span><span class="val good">211.6</span></div>
+    </div>
+    <div class="card" style="border-top:3px solid #ef4444;">
+      <h3>Death Overs (Ov 16-20)</h3>
+      <div class="mini-stat-row"><span class="lbl">Runs</span><span class="val highlight">10</span></div>
+      <div class="mini-stat-row"><span class="lbl">Balls</span><span class="val">24</span></div>
+      <div class="mini-stat-row"><span class="lbl">Strike Rate</span><span class="val bad">41.7</span></div>
+    </div>
+  </div>
+</div>
+<footer>
+  <p>Data: Cricsheet &bull; ICC Men's T20 World Cup 2026 &bull; India Analytics Dashboard</p>
+  <p style="margin-top:4px;">Analysis: <span style="color:var(--india-orange);">Ishan Kishan</span> &bull; Tournament: Feb 7 – Mar 8, 2026</p>
+</footer>
+</div>
+
+<script>
+
+const GRID = { color:'rgba(255,255,255,0.06)' };
+const TICK = { color:'#94a3b8', font:{size:11} };
+const FONT = { size:11, family:"'Segoe UI',system-ui,sans-serif" };
+Chart.register(ChartDataLabels);
+const DL_OFF = { plugins: { datalabels: { display: false } } };
+
+function downloadChart(id, name) {
+  const a = document.createElement('a');
+  a.href = document.getElementById(id).toDataURL('image/png');
+  a.download = name + '.png';
+  a.click();
+}
+
+function barDL(color) {
+  return {
+    datalabels: {
+      display: true,
+      color: color || '#e2e8f0',
+      font: { size: 10, weight: '600' },
+      anchor: 'end', align: 'end',
+      formatter: v => v === 0 ? '' : v
+    }
+  };
+}
+
+function doughnutDL() {
+  return {
+    datalabels: {
+      display: true,
+      color: '#fff',
+      font: { size: 11, weight: '700' },
+      formatter: (v, ctx) => {
+        const total = ctx.dataset.data.reduce((a,b) => a+b, 0);
+        const pct = (v/total*100).toFixed(1);
+        return v > 0 ? pct + '%' : '';
+      }
+    }
+  };
+}
+
+const labels=['USA', 'NAM', 'PAK', 'NED', 'SA', 'ZIM', 'WI', 'ENG', 'NZ(F)'];
+const runsData=[20, 61, 77, 18, 0, 38, 10, 39, 54];
+new Chart(document.getElementById('chartRuns'),{
+  type:'bar',data:{labels,datasets:[{label:'Runs',data:runsData,
+    backgroundColor:runsData.map(r=>r===0?'#334155':r>=60?'#fbbf24':r>=30?'#22c55e':'#3b82f6'),borderRadius:6}]},
+  options:{responsive:true,maintainAspectRatio:false,plugins:{legend:{display:false},...barDL()},scales:{x:{grid:GRID,ticks:TICK},y:{grid:GRID,ticks:TICK,beginAtZero:true}}}
+});
+new Chart(document.getElementById('chartPhase'),{
+  type:'radar',
+  data:{labels:['Powerplay','Middle','Death'],datasets:[{label:'Runs',data:[161,146,10],
+    backgroundColor:'rgba(251,191,36,0.2)',borderColor:'#fbbf24',pointBackgroundColor:'#fbbf24',borderWidth:2}]},
+  options:{responsive:true,maintainAspectRatio:false,plugins:{legend:{labels:{color:'#94a3b8'}},datalabels:{display:false}},scales:{r:{ticks:{color:'#94a3b8',backdropColor:'transparent'},grid:{color:'rgba(255,255,255,0.1)'},pointLabels:{color:'#e2e8f0',font:{size:11}}}}}
+});
+new Chart(document.getElementById('chartBoundary'),{
+  type:'bar',data:{labels,datasets:[
+    {label:'Fours',data:[1,6,10,2,0,4,2,4,4],backgroundColor:'#3b82f6',borderRadius:4},
+    {label:'Sixes',data:[2,5,3,1,0,1,0,2,4],backgroundColor:'#a855f7',borderRadius:4},
+  ]},
+  options:{responsive:true,maintainAspectRatio:false,plugins:{legend:{labels:{color:'#94a3b8'}},datalabels:{display:false}},scales:{x:{grid:GRID,ticks:TICK,stacked:true},y:{grid:GRID,ticks:TICK,stacked:true}}}
+});
+new Chart(document.getElementById('chartShots'),{
+  type:'doughnut',data:{labels:['Sixes','Fours','Twos','Singles','Dots'],
+    datasets:[{data:[18,33,5,60,48],backgroundColor:['#a855f7','#3b82f6','#22c55e','#f59e0b','#ef4444'],borderWidth:2,borderColor:'#1e293b'}]},
+  options:{responsive:true,maintainAspectRatio:false,plugins:{legend:{position:'right',labels:{color:'#94a3b8',font:FONT}},...doughnutDL()}}
+});
+</script></body></html>

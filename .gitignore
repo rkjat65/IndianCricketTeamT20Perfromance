@@ -1,0 +1,26 @@
+# Environment variables (SENSITIVE - NEVER COMMIT)
+.env
+
+# MacOS system files
+.DS_Store
+
+# Python caches and compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
+.venv/
+
+# Database files (Generate these locally via data scripts instead of committing)
+*.db
+*.sqlite
+*.sqlite3
+india_t20wc2026.db
+
+# Generated Data Exports (Optional: uncomment to ignore generated CSVs to save space)
+# *.csv
+# *export.json
+
+# Test scripts
+test_gemini.py

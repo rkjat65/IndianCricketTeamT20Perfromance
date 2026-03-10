@@ -1,0 +1,356 @@
+match_id,date,innings,batting_team,bowling_team,over_num,phase,bowler,runs,wickets,balls,dots,fours,sixes,extras,cumulative_runs,cumulative_wickets,run_rate
+1512721,2026-02-07,1,India,United States of America,1,powerplay,SN Netravalkar,7,0,6,4,0,1,0,7,0,7.0
+1512721,2026-02-07,1,India,United States of America,2,powerplay,Ali Khan,2,1,6,4,0,0,0,9,1,4.5
+1512721,2026-02-07,1,India,United States of America,3,powerplay,SN Netravalkar,16,0,6,1,2,1,0,25,1,8.33
+1512721,2026-02-07,1,India,United States of America,4,powerplay,SC van Schalkwyk,8,0,6,2,1,0,0,33,1,8.25
+1512721,2026-02-07,1,India,United States of America,5,powerplay,Ali Khan,11,0,6,3,1,1,0,44,1,8.8
+1512721,2026-02-07,1,India,United States of America,6,powerplay,SC van Schalkwyk,2,3,6,4,0,0,0,46,4,7.67
+1512721,2026-02-07,1,India,United States of America,7,middle,Mohammad Mohsin,3,0,6,3,0,0,0,49,4,7.0
+1512721,2026-02-07,1,India,United States of America,8,middle,SC van Schalkwyk,3,0,6,3,0,0,0,52,4,6.5
+1512721,2026-02-07,1,India,United States of America,9,middle,Mohammad Mohsin,1,0,6,5,0,0,0,53,4,5.89
+1512721,2026-02-07,1,India,United States of America,10,middle,Shubham Ranjane,10,0,6,2,2,0,0,63,4,6.3
+1512721,2026-02-07,1,India,United States of America,11,middle,Harmeet Singh,7,0,6,2,1,0,0,70,4,6.36
+1512721,2026-02-07,1,India,United States of America,12,middle,Mohammad Mohsin,3,1,6,3,0,0,0,73,5,6.08
+1512721,2026-02-07,1,India,United States of America,13,middle,Harmeet Singh,4,1,6,5,1,0,0,77,6,5.92
+1512721,2026-02-07,1,India,United States of America,14,middle,Mohammad Mohsin,9,0,6,2,1,0,0,86,6,6.14
+1512721,2026-02-07,1,India,United States of America,15,middle,Harmeet Singh,8,0,6,1,1,0,0,94,6,6.27
+1512721,2026-02-07,1,India,United States of America,16,death,SN Netravalkar,21,0,6,0,3,1,0,115,6,7.19
+1512721,2026-02-07,1,India,United States of America,17,death,Harmeet Singh,7,1,6,3,1,0,1,122,7,7.18
+1512721,2026-02-07,1,India,United States of America,18,death,Shubham Ranjane,6,0,6,4,1,0,1,128,7,7.11
+1512721,2026-02-07,1,India,United States of America,19,death,SC van Schalkwyk,12,1,6,3,1,1,1,140,8,7.37
+1512721,2026-02-07,1,India,United States of America,20,death,SN Netravalkar,21,1,6,1,2,2,0,161,9,8.05
+1512721,2026-02-07,2,United States of America,India,1,powerplay,Arshdeep Singh,2,0,6,5,0,0,2,2,0,2.0
+1512721,2026-02-07,2,United States of America,India,2,powerplay,Mohammed Siraj,9,1,6,3,0,1,1,11,1,5.5
+1512721,2026-02-07,2,United States of America,India,3,powerplay,Arshdeep Singh,1,1,6,5,0,0,0,12,2,4.0
+1512721,2026-02-07,2,United States of America,India,4,powerplay,Mohammed Siraj,3,1,6,3,0,0,0,15,3,3.75
+1512721,2026-02-07,2,United States of America,India,5,powerplay,Arshdeep Singh,9,0,6,0,1,0,0,24,3,4.8
+1512721,2026-02-07,2,United States of America,India,6,powerplay,Mohammed Siraj,7,0,6,2,1,0,0,31,3,5.17
+1512721,2026-02-07,2,United States of America,India,7,middle,CV Varun,5,0,6,2,0,0,0,36,3,5.14
+1512721,2026-02-07,2,United States of America,India,8,middle,AR Patel,3,0,6,3,0,0,0,39,3,4.88
+1512721,2026-02-07,2,United States of America,India,9,middle,CV Varun,2,0,6,4,0,0,0,41,3,4.56
+1512721,2026-02-07,2,United States of America,India,10,middle,AR Patel,8,0,6,3,0,1,0,49,3,4.9
+1512721,2026-02-07,2,United States of America,India,11,middle,HH Pandya,14,0,6,1,1,1,2,63,3,5.73
+1512721,2026-02-07,2,United States of America,India,12,middle,CV Varun,8,1,6,2,1,0,0,71,4,5.92
+1512721,2026-02-07,2,United States of America,India,13,middle,HH Pandya,7,0,6,2,1,0,0,78,4,6.0
+1512721,2026-02-07,2,United States of America,India,14,middle,AR Patel,11,0,6,0,0,1,0,89,4,6.36
+1512721,2026-02-07,2,United States of America,India,15,middle,CV Varun,9,0,6,2,0,1,0,98,4,6.53
+1512721,2026-02-07,2,United States of America,India,16,death,AR Patel,2,2,6,4,0,0,0,100,6,6.25
+1512721,2026-02-07,2,United States of America,India,17,death,HH Pandya,4,0,6,2,0,0,0,104,6,6.12
+1512721,2026-02-07,2,United States of America,India,18,death,Arshdeep Singh,7,1,6,2,1,0,0,111,7,6.17
+1512721,2026-02-07,2,United States of America,India,19,death,HH Pandya,10,0,6,2,0,1,0,121,7,6.37
+1512721,2026-02-07,2,United States of America,India,20,death,Mohammed Siraj,11,1,6,4,1,1,1,132,8,6.6
+1512736,2026-02-12,1,India,Namibia,1,powerplay,R Trumpelmann,8,0,6,4,0,1,1,8,0,8.0
+1512736,2026-02-12,1,India,Namibia,2,powerplay,B Shikongo,17,1,6,2,1,2,0,25,1,12.5
+1512736,2026-02-12,1,India,Namibia,3,powerplay,JJ Smit,10,0,6,2,2,0,0,35,1,11.67
+1512736,2026-02-12,1,India,Namibia,4,powerplay,B Shikongo,8,0,6,1,1,0,0,43,1,10.75
+1512736,2026-02-12,1,India,Namibia,5,powerplay,R Trumpelmann,15,0,6,1,3,0,0,58,1,11.6
+1512736,2026-02-12,1,India,Namibia,6,powerplay,JJ Smit,28,0,6,1,1,4,0,86,1,14.33
+1512736,2026-02-12,1,India,Namibia,7,middle,M Heingo,18,0,6,0,2,1,0,104,1,14.86
+1512736,2026-02-12,1,India,Namibia,8,middle,MG Erasmus,1,1,6,5,0,0,0,105,2,13.12
+1512736,2026-02-12,1,India,Namibia,9,middle,BM Scholtz,5,0,6,1,0,0,0,110,2,12.22
+1512736,2026-02-12,1,India,Namibia,10,middle,MG Erasmus,10,0,6,2,0,1,1,120,2,12.0
+1512736,2026-02-12,1,India,Namibia,11,middle,BM Scholtz,2,1,6,4,0,0,0,122,3,11.09
+1512736,2026-02-12,1,India,Namibia,12,middle,MG Erasmus,2,1,6,4,0,0,0,124,4,10.33
+1512736,2026-02-12,1,India,Namibia,13,middle,BM Scholtz,10,0,6,1,0,1,0,134,4,10.31
+1512736,2026-02-12,1,India,Namibia,14,middle,R Trumpelmann,10,0,6,1,1,0,1,144,4,10.29
+1512736,2026-02-12,1,India,Namibia,15,middle,BM Scholtz,24,0,6,1,1,2,6,168,4,11.2
+1512736,2026-02-12,1,India,Namibia,16,death,B Shikongo,16,0,6,1,2,1,0,184,4,11.5
+1512736,2026-02-12,1,India,Namibia,17,death,R Trumpelmann,6,0,6,0,0,0,1,190,4,11.18
+1512736,2026-02-12,1,India,Namibia,18,death,JJ Smit,9,0,6,0,1,0,0,199,4,11.06
+1512736,2026-02-12,1,India,Namibia,19,death,MG Erasmus,7,3,6,4,0,1,0,206,7,10.84
+1512736,2026-02-12,1,India,Namibia,20,death,JJ Smit,3,2,6,3,0,0,0,209,9,10.45
+1512736,2026-02-12,2,Namibia,India,1,powerplay,HH Pandya,2,0,6,4,0,0,0,2,0,2.0
+1512736,2026-02-12,2,Namibia,India,2,powerplay,Arshdeep Singh,8,0,6,1,1,0,0,10,0,5.0
+1512736,2026-02-12,2,Namibia,India,3,powerplay,HH Pandya,13,0,6,1,1,1,0,23,0,7.67
+1512736,2026-02-12,2,Namibia,India,4,powerplay,Arshdeep Singh,11,1,6,2,2,0,1,34,1,8.5
+1512736,2026-02-12,2,Namibia,India,5,powerplay,S Dube,6,0,6,1,0,0,0,40,1,8.0
+1512736,2026-02-12,2,Namibia,India,6,powerplay,Arshdeep Singh,17,0,6,1,2,1,1,57,1,9.5
+1512736,2026-02-12,2,Namibia,India,7,middle,JJ Bumrah,10,0,6,2,1,0,3,67,1,9.57
+1512736,2026-02-12,2,Namibia,India,8,middle,CV Varun,4,1,6,3,0,0,0,71,2,8.88
+1512736,2026-02-12,2,Namibia,India,9,middle,AR Patel,14,0,6,2,0,2,0,85,2,9.44
+1512736,2026-02-12,2,Namibia,India,10,middle,CV Varun,3,2,6,3,0,0,0,88,4,8.8
+1512736,2026-02-12,2,Namibia,India,11,middle,AR Patel,0,1,6,6,0,0,0,88,5,8.0
+1512736,2026-02-12,2,Namibia,India,12,middle,JJ Bumrah,2,0,6,4,0,0,0,90,5,7.5
+1512736,2026-02-12,2,Namibia,India,13,middle,AR Patel,6,1,6,3,1,0,0,96,6,7.38
+1512736,2026-02-12,2,Namibia,India,14,middle,JJ Bumrah,4,0,6,2,0,0,0,100,6,7.14
+1512736,2026-02-12,2,Namibia,India,15,middle,HH Pandya,5,0,6,2,0,0,0,105,6,7.0
+1512736,2026-02-12,2,Namibia,India,16,death,S Dube,5,0,6,4,0,0,3,110,6,6.88
+1512736,2026-02-12,2,Namibia,India,17,death,JJ Bumrah,5,1,6,4,1,0,0,115,7,6.76
+1512736,2026-02-12,2,Namibia,India,18,death,HH Pandya,1,2,6,5,0,0,0,116,9,6.44
+1512736,2026-02-12,2,Namibia,India,19,death,S Dube,0,1,2,2,0,0,0,116,10,6.11
+1512745,2026-02-15,1,India,Pakistan,1,powerplay,Agha Salman,1,1,6,5,0,0,0,1,1,1.0
+1512745,2026-02-15,1,India,Pakistan,2,powerplay,Shaheen Shah Afridi,15,0,6,2,2,1,0,16,1,8.0
+1512745,2026-02-15,1,India,Pakistan,3,powerplay,Agha Salman,9,0,6,1,1,0,0,25,1,8.33
+1512745,2026-02-15,1,India,Pakistan,4,powerplay,Saim Ayub,5,0,6,4,1,0,0,30,1,7.5
+1512745,2026-02-15,1,India,Pakistan,5,powerplay,Abrar Ahmed,11,0,6,3,1,1,0,41,1,8.2
+1512745,2026-02-15,1,India,Pakistan,6,powerplay,Saim Ayub,11,0,6,1,2,0,0,52,1,8.67
+1512745,2026-02-15,1,India,Pakistan,7,middle,Abrar Ahmed,13,0,6,2,3,0,0,65,1,9.29
+1512745,2026-02-15,1,India,Pakistan,8,middle,Shadab Khan,17,0,6,0,1,1,0,82,1,10.25
+1512745,2026-02-15,1,India,Pakistan,9,middle,Saim Ayub,7,1,6,2,1,0,0,89,2,9.89
+1512745,2026-02-15,1,India,Pakistan,10,middle,Mohammad Nawaz,3,0,6,3,0,0,0,92,2,9.2
+1512745,2026-02-15,1,India,Pakistan,11,middle,Usman Tariq,6,0,6,3,1,0,0,98,2,8.91
+1512745,2026-02-15,1,India,Pakistan,12,middle,Mohammad Nawaz,10,0,6,1,0,1,1,108,2,9.0
+1512745,2026-02-15,1,India,Pakistan,13,middle,Usman Tariq,10,0,6,0,0,0,1,118,2,9.08
+1512745,2026-02-15,1,India,Pakistan,14,middle,Mohammad Nawaz,7,0,6,3,1,0,0,125,2,8.93
+1512745,2026-02-15,1,India,Pakistan,15,middle,Saim Ayub,2,2,6,4,0,0,0,127,4,8.47
+1512745,2026-02-15,1,India,Pakistan,16,death,Mohammad Nawaz,9,0,6,0,1,0,0,136,4,8.5
+1512745,2026-02-15,1,India,Pakistan,17,death,Usman Tariq,4,0,6,2,0,0,0,140,4,8.24
+1512745,2026-02-15,1,India,Pakistan,18,death,Abrar Ahmed,14,0,6,0,1,1,0,154,4,8.56
+1512745,2026-02-15,1,India,Pakistan,19,death,Usman Tariq,5,1,6,4,1,0,1,159,5,8.37
+1512745,2026-02-15,1,India,Pakistan,20,death,Shaheen Shah Afridi,16,2,6,1,2,1,0,175,7,8.75
+1512745,2026-02-15,2,Pakistan,India,1,powerplay,HH Pandya,0,1,6,6,0,0,0,0,1,0.0
+1512745,2026-02-15,2,Pakistan,India,2,powerplay,JJ Bumrah,13,2,6,2,1,1,0,13,3,6.5
+1512745,2026-02-15,2,Pakistan,India,3,powerplay,HH Pandya,8,0,6,3,0,1,0,21,3,7.0
+1512745,2026-02-15,2,Pakistan,India,4,powerplay,JJ Bumrah,4,0,6,3,0,0,1,25,3,6.25
+1512745,2026-02-15,2,Pakistan,India,5,powerplay,AR Patel,9,1,6,3,2,0,0,34,4,6.8
+1512745,2026-02-15,2,Pakistan,India,6,powerplay,CV Varun,4,0,6,3,0,0,0,38,4,6.33
+1512745,2026-02-15,2,Pakistan,India,7,middle,AR Patel,9,0,6,3,2,0,0,47,4,6.71
+1512745,2026-02-15,2,Pakistan,India,8,middle,CV Varun,10,0,6,1,1,0,0,57,4,7.12
+1512745,2026-02-15,2,Pakistan,India,9,middle,AR Patel,9,0,6,3,2,0,0,66,4,7.33
+1512745,2026-02-15,2,Pakistan,India,10,middle,Kuldeep Yadav,5,0,6,1,0,0,0,71,4,7.1
+1512745,2026-02-15,2,Pakistan,India,11,middle,AR Patel,2,1,6,4,0,0,0,73,5,6.64
+1512745,2026-02-15,2,Pakistan,India,12,middle,Kuldeep Yadav,5,1,6,4,1,0,0,78,6,6.5
+1512745,2026-02-15,2,Pakistan,India,13,middle,Tilak Varma,6,1,6,3,1,0,0,84,7,6.46
+1512745,2026-02-15,2,Pakistan,India,14,middle,Kuldeep Yadav,5,0,6,2,0,0,2,89,7,6.36
+1512745,2026-02-15,2,Pakistan,India,15,middle,Tilak Varma,5,0,6,2,0,0,0,94,7,6.27
+1512745,2026-02-15,2,Pakistan,India,16,death,CV Varun,3,2,6,4,0,0,0,97,9,6.06
+1512745,2026-02-15,2,Pakistan,India,17,death,RK Singh,9,0,6,3,2,0,0,106,9,6.24
+1512745,2026-02-15,2,Pakistan,India,18,death,HH Pandya,8,1,6,4,0,1,1,114,10,6.33
+1512754,2026-02-18,1,India,Netherlands,1,powerplay,A Dutt,3,1,6,5,0,0,0,3,1,3.0
+1512754,2026-02-18,1,India,Netherlands,2,powerplay,LV van Beek,15,0,6,1,1,1,0,18,1,9.0
+1512754,2026-02-18,1,India,Netherlands,3,powerplay,A Dutt,5,0,6,4,1,0,0,23,1,7.67
+1512754,2026-02-18,1,India,Netherlands,4,powerplay,CN Ackermann,12,0,6,2,1,1,0,35,1,8.75
+1512754,2026-02-18,1,India,Netherlands,5,powerplay,A Dutt,9,1,6,3,2,0,0,44,2,8.8
+1512754,2026-02-18,1,India,Netherlands,6,powerplay,K Klein,7,0,6,2,1,0,0,51,2,8.5
+1512754,2026-02-18,1,India,Netherlands,7,middle,CN Ackermann,5,0,6,2,0,0,0,56,2,8.0
+1512754,2026-02-18,1,India,Netherlands,8,middle,BFW de Leede,4,0,6,2,0,0,0,60,2,7.5
+1512754,2026-02-18,1,India,Netherlands,9,middle,LV van Beek,9,1,6,1,1,0,1,69,3,7.67
+1512754,2026-02-18,1,India,Netherlands,10,middle,K Klein,5,0,6,1,0,0,0,74,3,7.4
+1512754,2026-02-18,1,India,Netherlands,11,middle,A Dutt,2,0,6,4,0,0,0,76,3,6.91
+1512754,2026-02-18,1,India,Netherlands,12,middle,BFW de Leede,13,0,6,0,0,1,2,89,3,7.42
+1512754,2026-02-18,1,India,Netherlands,13,middle,CN Ackermann,19,0,6,1,1,2,1,108,3,8.31
+1512754,2026-02-18,1,India,Netherlands,14,middle,K Klein,5,1,6,2,0,0,0,113,4,8.07
+1512754,2026-02-18,1,India,Netherlands,15,middle,BFW de Leede,5,0,6,1,0,0,0,118,4,7.87
+1512754,2026-02-18,1,India,Netherlands,16,death,RE van der Merwe,15,0,6,1,0,2,0,133,4,8.31
+1512754,2026-02-18,1,India,Netherlands,17,death,LV van Beek,20,0,6,0,1,2,1,153,4,9.0
+1512754,2026-02-18,1,India,Netherlands,18,death,BFW de Leede,6,0,6,3,1,0,0,159,4,8.83
+1512754,2026-02-18,1,India,Netherlands,19,death,K Klein,21,0,6,1,1,2,2,180,4,9.47
+1512754,2026-02-18,1,India,Netherlands,20,death,LV van Beek,13,2,6,3,0,2,1,193,6,9.65
+1512754,2026-02-18,2,Netherlands,India,1,powerplay,Arshdeep Singh,6,0,6,4,1,0,0,6,0,6.0
+1512754,2026-02-18,2,Netherlands,India,2,powerplay,JJ Bumrah,5,0,6,5,1,0,1,11,0,5.5
+1512754,2026-02-18,2,Netherlands,India,3,powerplay,Arshdeep Singh,6,0,6,3,1,0,1,17,0,5.67
+1512754,2026-02-18,2,Netherlands,India,4,powerplay,JJ Bumrah,5,0,6,4,1,0,0,22,0,5.5
+1512754,2026-02-18,2,Netherlands,India,5,powerplay,Washington Sundar,11,0,6,1,0,1,0,33,0,6.6
+1512754,2026-02-18,2,Netherlands,India,6,powerplay,CV Varun,3,1,6,4,0,0,1,36,1,6.0
+1512754,2026-02-18,2,Netherlands,India,7,middle,Washington Sundar,8,0,6,1,1,0,0,44,1,6.29
+1512754,2026-02-18,2,Netherlands,India,8,middle,HH Pandya,8,1,6,1,1,0,0,52,2,6.5
+1512754,2026-02-18,2,Netherlands,India,9,middle,CV Varun,6,0,6,3,1,0,0,58,2,6.44
+1512754,2026-02-18,2,Netherlands,India,10,middle,HH Pandya,14,0,6,1,1,1,1,72,2,7.2
+1512754,2026-02-18,2,Netherlands,India,11,middle,Abhishek Sharma,10,0,6,1,0,1,0,82,2,7.45
+1512754,2026-02-18,2,Netherlands,India,12,middle,S Dube,12,0,6,1,2,0,1,94,2,7.83
+1512754,2026-02-18,2,Netherlands,India,13,middle,CV Varun,5,2,6,2,0,0,0,99,4,7.62
+1512754,2026-02-18,2,Netherlands,India,14,middle,S Dube,13,1,6,2,1,1,0,112,5,8.0
+1512754,2026-02-18,2,Netherlands,India,15,middle,Washington Sundar,6,0,6,0,0,0,0,118,5,7.87
+1512754,2026-02-18,2,Netherlands,India,16,death,JJ Bumrah,7,1,6,2,1,0,0,125,6,7.81
+1512754,2026-02-18,2,Netherlands,India,17,death,Washington Sundar,11,0,6,1,2,0,0,136,6,8.0
+1512754,2026-02-18,2,Netherlands,India,18,death,Arshdeep Singh,12,0,6,0,2,0,1,148,6,8.22
+1512754,2026-02-18,2,Netherlands,India,19,death,HH Pandya,18,0,6,0,2,1,0,166,6,8.74
+1512754,2026-02-18,2,Netherlands,India,20,death,S Dube,10,1,6,2,1,0,0,176,7,8.8
+1512761,2026-02-22,1,South Africa,India,1,powerplay,Arshdeep Singh,4,0,6,2,0,0,1,4,0,4.0
+1512761,2026-02-22,1,South Africa,India,2,powerplay,JJ Bumrah,6,1,6,3,1,0,0,10,1,5.0
+1512761,2026-02-22,1,South Africa,India,3,powerplay,Arshdeep Singh,9,1,6,2,0,1,0,19,2,6.33
+1512761,2026-02-22,1,South Africa,India,4,powerplay,JJ Bumrah,1,1,6,5,0,0,0,20,3,5.0
+1512761,2026-02-22,1,South Africa,India,5,powerplay,CV Varun,11,0,6,2,2,0,0,31,3,6.2
+1512761,2026-02-22,1,South Africa,India,6,powerplay,Arshdeep Singh,10,0,6,3,2,0,1,41,3,6.83
+1512761,2026-02-22,1,South Africa,India,7,middle,Washington Sundar,11,0,6,1,2,0,0,52,3,7.43
+1512761,2026-02-22,1,South Africa,India,8,middle,HH Pandya,4,0,6,2,0,0,0,56,3,7.0
+1512761,2026-02-22,1,South Africa,India,9,middle,CV Varun,17,0,6,2,1,2,0,73,3,8.11
+1512761,2026-02-22,1,South Africa,India,10,middle,HH Pandya,11,0,6,2,0,1,1,84,3,8.4
+1512761,2026-02-22,1,South Africa,India,11,middle,S Dube,15,0,6,2,1,1,2,99,3,9.0
+1512761,2026-02-22,1,South Africa,India,12,middle,CV Varun,12,0,6,0,1,0,4,111,3,9.25
+1512761,2026-02-22,1,South Africa,India,13,middle,S Dube,17,1,6,1,0,2,1,128,4,9.85
+1512761,2026-02-22,1,South Africa,India,14,middle,Washington Sundar,6,0,6,0,0,0,0,134,4,9.57
+1512761,2026-02-22,1,South Africa,India,15,middle,HH Pandya,10,0,6,1,1,0,0,144,4,9.6
+1512761,2026-02-22,1,South Africa,India,16,death,CV Varun,8,1,6,3,0,1,0,152,5,9.5
+1512761,2026-02-22,1,South Africa,India,17,death,JJ Bumrah,5,0,6,1,0,0,0,157,5,9.24
+1512761,2026-02-22,1,South Africa,India,18,death,Arshdeep Singh,7,1,6,2,1,0,1,164,6,9.11
+1512761,2026-02-22,1,South Africa,India,19,death,JJ Bumrah,3,1,6,3,0,0,0,167,7,8.79
+1512761,2026-02-22,1,South Africa,India,20,death,HH Pandya,20,0,6,1,1,2,0,187,7,9.35
+1512761,2026-02-22,2,India,South Africa,1,powerplay,AK Markram,5,1,6,4,1,0,0,5,1,5.0
+1512761,2026-02-22,2,India,South Africa,2,powerplay,M Jansen,8,1,6,4,2,0,0,13,2,6.5
+1512761,2026-02-22,2,India,South Africa,3,powerplay,K Rabada,10,0,6,4,1,1,0,23,2,7.67
+1512761,2026-02-22,2,India,South Africa,4,powerplay,L Ngidi,3,0,6,4,0,0,1,26,2,6.5
+1512761,2026-02-22,2,India,South Africa,5,powerplay,M Jansen,3,1,6,3,0,0,0,29,3,5.8
+1512761,2026-02-22,2,India,South Africa,6,powerplay,K Rabada,2,0,6,4,0,0,0,31,3,5.17
+1512761,2026-02-22,2,India,South Africa,7,middle,KA Maharaj,11,0,6,0,0,1,0,42,3,6.0
+1512761,2026-02-22,2,India,South Africa,8,middle,C Bosch,5,1,6,2,0,0,1,47,4,5.88
+1512761,2026-02-22,2,India,South Africa,9,middle,L Ngidi,4,0,6,2,0,0,0,51,4,5.67
+1512761,2026-02-22,2,India,South Africa,10,middle,C Bosch,6,1,6,3,0,0,1,57,5,5.7
+1512761,2026-02-22,2,India,South Africa,11,middle,KA Maharaj,11,0,6,1,0,1,1,68,5,6.18
+1512761,2026-02-22,2,India,South Africa,12,middle,K Rabada,7,0,6,2,1,0,0,75,5,6.25
+1512761,2026-02-22,2,India,South Africa,13,middle,M Jansen,6,0,6,0,0,0,1,81,5,6.23
+1512761,2026-02-22,2,India,South Africa,14,middle,L Ngidi,5,0,6,1,0,0,0,86,5,6.14
+1512761,2026-02-22,2,India,South Africa,15,middle,KA Maharaj,2,3,6,4,0,0,0,88,8,5.87
+1512761,2026-02-22,2,India,South Africa,16,death,K Rabada,13,0,6,3,0,2,0,101,8,6.31
+1512761,2026-02-22,2,India,South Africa,17,death,C Bosch,1,0,6,5,0,0,0,102,8,6.0
+1512761,2026-02-22,2,India,South Africa,18,death,L Ngidi,3,0,6,4,0,0,0,105,8,5.83
+1512761,2026-02-22,2,India,South Africa,19,death,M Jansen,6,2,5,4,0,1,0,111,10,5.84
+1512766,2026-02-26,1,India,Zimbabwe,1,powerplay,R Ngarava,13,0,6,2,0,1,4,13,0,13.0
+1512766,2026-02-26,1,India,Zimbabwe,2,powerplay,B Muzarabani,10,0,6,2,0,1,0,23,0,11.5
+1512766,2026-02-26,1,India,Zimbabwe,3,powerplay,TT Maposa,23,0,6,1,3,1,3,46,0,15.33
+1512766,2026-02-26,1,India,Zimbabwe,4,powerplay,B Muzarabani,3,1,6,3,0,0,0,49,1,12.25
+1512766,2026-02-26,1,India,Zimbabwe,5,powerplay,B Evans,14,0,6,2,1,1,1,63,1,12.6
+1512766,2026-02-26,1,India,Zimbabwe,6,powerplay,R Ngarava,17,0,6,1,2,1,0,80,1,13.33
+1512766,2026-02-26,1,India,Zimbabwe,7,middle,Sikandar Raza,4,0,6,2,0,0,0,84,1,12.0
+1512766,2026-02-26,1,India,Zimbabwe,8,middle,BJ Bennett,6,0,6,0,0,0,0,90,1,11.25
+1512766,2026-02-26,1,India,Zimbabwe,9,middle,Sikandar Raza,9,0,6,1,1,0,0,99,1,11.0
+1512766,2026-02-26,1,India,Zimbabwe,10,middle,BJ Bennett,10,0,6,1,0,1,0,109,1,10.9
+1512766,2026-02-26,1,India,Zimbabwe,11,middle,Sikandar Raza,16,1,6,1,2,1,0,125,2,11.36
+1512766,2026-02-26,1,India,Zimbabwe,12,middle,B Evans,9,0,6,1,1,0,0,134,2,11.17
+1512766,2026-02-26,1,India,Zimbabwe,13,middle,TT Maposa,17,1,6,1,2,1,1,151,3,11.62
+1512766,2026-02-26,1,India,Zimbabwe,14,middle,RP Burl,10,0,6,2,0,1,1,161,3,11.5
+1512766,2026-02-26,1,India,Zimbabwe,15,middle,R Ngarava,15,1,6,1,1,1,0,176,4,11.73
+1512766,2026-02-26,1,India,Zimbabwe,16,death,B Muzarabani,11,0,6,0,1,0,0,187,4,11.69
+1512766,2026-02-26,1,India,Zimbabwe,17,death,B Evans,14,0,6,2,1,1,1,201,4,11.82
+1512766,2026-02-26,1,India,Zimbabwe,18,death,B Muzarabani,19,0,6,0,1,2,0,220,4,12.22
+1512766,2026-02-26,1,India,Zimbabwe,19,death,R Ngarava,21,0,6,0,1,2,1,241,4,12.68
+1512766,2026-02-26,1,India,Zimbabwe,20,death,B Evans,15,0,6,2,0,2,0,256,4,12.8
+1512766,2026-02-26,2,Zimbabwe,India,1,powerplay,Arshdeep Singh,4,0,6,3,0,0,0,4,0,4.0
+1512766,2026-02-26,2,Zimbabwe,India,2,powerplay,HH Pandya,6,0,6,5,0,1,0,10,0,5.0
+1512766,2026-02-26,2,Zimbabwe,India,3,powerplay,Arshdeep Singh,9,0,6,2,1,0,1,19,0,6.33
+1512766,2026-02-26,2,Zimbabwe,India,4,powerplay,HH Pandya,6,0,6,2,0,0,0,25,0,6.25
+1512766,2026-02-26,2,Zimbabwe,India,5,powerplay,JJ Bumrah,8,0,6,4,2,0,0,33,0,6.6
+1512766,2026-02-26,2,Zimbabwe,India,6,powerplay,CV Varun,11,0,6,2,0,1,0,44,0,7.33
+1512766,2026-02-26,2,Zimbabwe,India,7,middle,AR Patel,4,1,6,3,0,0,2,48,1,6.86
+1512766,2026-02-26,2,Zimbabwe,India,8,middle,JJ Bumrah,3,0,6,3,0,0,0,51,1,6.38
+1512766,2026-02-26,2,Zimbabwe,India,9,middle,AR Patel,19,0,6,0,1,2,0,70,1,7.78
+1512766,2026-02-26,2,Zimbabwe,India,10,middle,CV Varun,3,1,6,3,0,0,0,73,2,7.3
+1512766,2026-02-26,2,Zimbabwe,India,11,middle,AR Patel,5,0,6,1,0,0,0,78,2,7.09
+1512766,2026-02-26,2,Zimbabwe,India,12,middle,CV Varun,9,0,6,2,0,1,0,87,2,7.25
+1512766,2026-02-26,2,Zimbabwe,India,13,middle,JJ Bumrah,10,0,6,1,0,1,0,97,2,7.46
+1512766,2026-02-26,2,Zimbabwe,India,14,middle,AR Patel,8,0,6,2,1,0,1,105,2,7.5
+1512766,2026-02-26,2,Zimbabwe,India,15,middle,S Dube,26,0,6,1,2,2,4,131,2,8.73
+1512766,2026-02-26,2,Zimbabwe,India,16,death,CV Varun,13,0,6,1,1,1,1,144,2,9.0
+1512766,2026-02-26,2,Zimbabwe,India,17,death,Arshdeep Singh,8,2,6,4,2,0,0,152,4,8.94
+1512766,2026-02-26,2,Zimbabwe,India,18,death,HH Pandya,9,0,6,1,1,0,0,161,4,8.94
+1512766,2026-02-26,2,Zimbabwe,India,19,death,Arshdeep Singh,3,1,6,3,0,0,0,164,5,8.63
+1512766,2026-02-26,2,Zimbabwe,India,20,death,S Dube,20,1,6,1,1,2,2,184,6,9.2
+1512770,2026-03-01,1,West Indies,India,1,powerplay,Arshdeep Singh,3,0,6,3,0,0,0,3,0,3.0
+1512770,2026-03-01,1,West Indies,India,2,powerplay,HH Pandya,10,0,6,4,1,1,0,13,0,6.5
+1512770,2026-03-01,1,West Indies,India,3,powerplay,Arshdeep Singh,10,0,6,2,2,0,0,23,0,7.67
+1512770,2026-03-01,1,West Indies,India,4,powerplay,AR Patel,5,0,6,4,1,0,0,28,0,7.0
+1512770,2026-03-01,1,West Indies,India,5,powerplay,JJ Bumrah,7,0,6,2,1,0,0,35,0,7.0
+1512770,2026-03-01,1,West Indies,India,6,powerplay,AR Patel,10,0,6,2,2,0,0,45,0,7.5
+1512770,2026-03-01,1,West Indies,India,7,middle,HH Pandya,11,0,6,1,0,1,0,56,0,8.0
+1512770,2026-03-01,1,West Indies,India,8,middle,AR Patel,10,0,6,1,1,0,0,66,0,8.25
+1512770,2026-03-01,1,West Indies,India,9,middle,CV Varun,3,1,6,3,0,0,0,69,1,7.67
+1512770,2026-03-01,1,West Indies,India,10,middle,HH Pandya,13,0,6,1,0,1,3,82,1,8.2
+1512770,2026-03-01,1,West Indies,India,11,middle,CV Varun,17,0,6,0,1,1,0,99,1,9.0
+1512770,2026-03-01,1,West Indies,India,12,middle,JJ Bumrah,4,2,6,3,0,0,0,103,3,8.58
+1512770,2026-03-01,1,West Indies,India,13,middle,AR Patel,10,0,6,2,0,1,0,113,3,8.69
+1512770,2026-03-01,1,West Indies,India,14,middle,CV Varun,6,0,6,1,0,0,0,119,3,8.5
+1512770,2026-03-01,1,West Indies,India,15,middle,HH Pandya,6,1,6,5,0,1,0,125,4,8.33
+1512770,2026-03-01,1,West Indies,India,16,death,Arshdeep Singh,24,0,6,1,1,2,6,149,4,9.31
+1512770,2026-03-01,1,West Indies,India,17,death,CV Varun,14,0,6,1,1,1,0,163,4,9.59
+1512770,2026-03-01,1,West Indies,India,18,death,JJ Bumrah,12,0,6,0,2,0,0,175,4,9.72
+1512770,2026-03-01,1,West Indies,India,19,death,Arshdeep Singh,6,0,6,2,0,0,1,181,4,9.53
+1512770,2026-03-01,1,West Indies,India,20,death,JJ Bumrah,14,0,6,1,1,1,1,195,4,9.75
+1512770,2026-03-01,2,India,West Indies,1,powerplay,AJ Hosein,5,0,6,4,1,0,0,5,0,5.0
+1512770,2026-03-01,2,India,West Indies,2,powerplay,MW Forde,7,0,6,3,1,0,1,12,0,6.0
+1512770,2026-03-01,2,India,West Indies,3,powerplay,AJ Hosein,17,1,6,2,1,2,0,29,1,9.67
+1512770,2026-03-01,2,India,West Indies,4,powerplay,MW Forde,8,0,6,1,1,0,0,37,1,9.25
+1512770,2026-03-01,2,India,West Indies,5,powerplay,JO Holder,8,1,6,3,1,0,3,45,2,9.0
+1512770,2026-03-01,2,India,West Indies,6,powerplay,MW Forde,8,0,6,2,1,0,2,53,2,8.83
+1512770,2026-03-01,2,India,West Indies,7,middle,JO Holder,14,0,6,0,1,1,0,67,2,9.57
+1512770,2026-03-01,2,India,West Indies,8,middle,G Motie,11,0,6,1,2,0,0,78,2,9.75
+1512770,2026-03-01,2,India,West Indies,9,middle,R Shepherd,13,0,6,1,1,1,0,91,2,10.11
+1512770,2026-03-01,2,India,West Indies,10,middle,G Motie,7,0,6,2,1,0,0,98,2,9.8
+1512770,2026-03-01,2,India,West Indies,11,middle,S Joseph,3,1,6,3,0,0,0,101,3,9.18
+1512770,2026-03-01,2,India,West Indies,12,middle,RL Chase,3,0,6,3,0,0,0,104,3,8.67
+1512770,2026-03-01,2,India,West Indies,13,middle,S Joseph,17,0,6,1,4,0,0,121,3,9.31
+1512770,2026-03-01,2,India,West Indies,14,middle,RL Chase,15,0,6,0,1,1,0,136,3,9.71
+1512770,2026-03-01,2,India,West Indies,15,middle,JO Holder,10,1,6,2,2,0,0,146,4,9.73
+1512770,2026-03-01,2,India,West Indies,16,death,S Joseph,14,0,6,0,2,0,1,160,4,10.0
+1512770,2026-03-01,2,India,West Indies,17,death,R Shepherd,11,0,6,1,1,0,3,171,4,10.06
+1512770,2026-03-01,2,India,West Indies,18,death,JO Holder,8,0,6,1,1,0,0,179,4,9.94
+1512770,2026-03-01,2,India,West Indies,19,death,S Joseph,10,1,6,3,2,0,2,189,5,9.95
+1512770,2026-03-01,2,India,West Indies,20,death,R Shepherd,10,0,2,0,1,1,0,199,5,9.95
+1512772,2026-03-05,1,India,England,1,powerplay,JC Archer,12,0,6,2,1,1,0,12,0,12.0
+1512772,2026-03-05,1,India,England,2,powerplay,WG Jacks,8,1,6,4,2,0,0,20,1,10.0
+1512772,2026-03-05,1,India,England,3,powerplay,JC Archer,14,0,6,3,2,1,0,34,1,11.33
+1512772,2026-03-05,1,India,England,4,powerplay,WG Jacks,11,0,6,1,2,0,0,45,1,11.25
+1512772,2026-03-05,1,India,England,5,powerplay,J Overton,10,0,6,2,2,0,0,55,1,11.0
+1512772,2026-03-05,1,India,England,6,powerplay,SM Curran,12,0,6,1,2,0,1,67,1,11.17
+1512772,2026-03-05,1,India,England,7,middle,AU Rashid,6,0,6,3,1,0,0,73,1,10.43
+1512772,2026-03-05,1,India,England,8,middle,LA Dawson,19,0,6,0,0,2,1,92,1,11.5
+1512772,2026-03-05,1,India,England,9,middle,SM Curran,20,0,6,0,1,2,1,112,1,12.44
+1512772,2026-03-05,1,India,England,10,middle,AU Rashid,7,1,6,2,1,0,0,119,2,11.9
+1512772,2026-03-05,1,India,England,11,middle,J Overton,11,0,6,1,0,1,1,130,2,11.82
+1512772,2026-03-05,1,India,England,12,middle,AU Rashid,15,0,6,1,0,2,0,145,2,12.08
+1512772,2026-03-05,1,India,England,13,middle,JC Archer,15,0,6,2,0,2,1,160,2,12.31
+1512772,2026-03-05,1,India,England,14,middle,WG Jacks,7,1,6,1,0,0,1,167,3,11.93
+1512772,2026-03-05,1,India,England,15,middle,SM Curran,10,0,6,1,1,0,1,177,3,11.8
+1512772,2026-03-05,1,India,England,16,death,AU Rashid,13,1,6,3,0,2,0,190,4,11.88
+1512772,2026-03-05,1,India,England,17,death,J Overton,15,0,6,0,3,0,0,205,4,12.06
+1512772,2026-03-05,1,India,England,18,death,SM Curran,12,1,6,1,0,1,2,217,5,12.06
+1512772,2026-03-05,1,India,England,19,death,JC Archer,20,1,6,2,0,3,1,237,6,12.47
+1512772,2026-03-05,1,India,England,20,death,WG Jacks,16,1,6,1,0,2,2,253,7,12.65
+1512772,2026-03-05,2,England,India,1,powerplay,Arshdeep Singh,13,0,6,2,3,0,0,13,0,13.0
+1512772,2026-03-05,2,England,India,2,powerplay,HH Pandya,2,1,6,4,0,0,1,15,1,7.5
+1512772,2026-03-05,2,England,India,3,powerplay,Arshdeep Singh,10,0,6,3,2,0,0,25,1,8.33
+1512772,2026-03-05,2,England,India,4,powerplay,HH Pandya,13,0,6,1,1,1,0,38,1,9.5
+1512772,2026-03-05,2,England,India,5,powerplay,JJ Bumrah,7,1,6,4,0,1,0,45,2,9.0
+1512772,2026-03-05,2,England,India,6,powerplay,CV Varun,23,1,6,1,1,3,0,68,3,11.33
+1512772,2026-03-05,2,England,India,7,middle,HH Pandya,15,0,6,1,1,1,1,83,3,11.86
+1512772,2026-03-05,2,England,India,8,middle,AR Patel,16,1,6,3,1,2,0,99,4,12.38
+1512772,2026-03-05,2,England,India,9,middle,CV Varun,14,0,6,1,3,0,0,113,4,12.56
+1512772,2026-03-05,2,England,India,10,middle,AR Patel,6,0,6,2,0,0,3,119,4,11.9
+1512772,2026-03-05,2,England,India,11,middle,JJ Bumrah,12,0,6,2,2,0,1,131,4,11.91
+1512772,2026-03-05,2,England,India,12,middle,CV Varun,14,0,6,0,1,1,0,145,4,12.08
+1512772,2026-03-05,2,England,India,13,middle,AR Patel,15,0,6,0,1,1,0,160,4,12.31
+1512772,2026-03-05,2,England,India,14,middle,Arshdeep Singh,12,1,6,2,1,0,3,172,5,12.29
+1512772,2026-03-05,2,England,India,15,middle,CV Varun,13,0,6,1,2,0,1,185,5,12.33
+1512772,2026-03-05,2,England,India,16,death,JJ Bumrah,8,0,6,1,1,0,0,193,5,12.06
+1512772,2026-03-05,2,England,India,17,death,Arshdeep Singh,16,0,6,1,1,1,2,209,5,12.29
+1512772,2026-03-05,2,England,India,18,death,JJ Bumrah,6,0,6,1,0,0,0,215,5,11.94
+1512772,2026-03-05,2,England,India,19,death,HH Pandya,9,1,6,2,0,1,0,224,6,11.79
+1512772,2026-03-05,2,England,India,20,death,S Dube,22,1,6,0,0,3,1,246,7,12.3
+1512773,2026-03-08,1,India,New Zealand,1,powerplay,MJ Henry,7,0,6,4,0,1,0,7,0,7.0
+1512773,2026-03-08,1,India,New Zealand,2,powerplay,GD Phillips,5,0,6,2,0,0,0,12,0,6.0
+1512773,2026-03-08,1,India,New Zealand,3,powerplay,JA Duffy,15,0,6,1,3,0,1,27,0,9.0
+1512773,2026-03-08,1,India,New Zealand,4,powerplay,LH Ferguson,24,0,6,1,2,2,3,51,0,12.75
+1512773,2026-03-08,1,India,New Zealand,5,powerplay,MJ Henry,21,0,6,0,0,2,4,72,0,14.4
+1512773,2026-03-08,1,India,New Zealand,6,powerplay,JA Duffy,20,0,6,1,3,1,0,92,0,15.33
+1512773,2026-03-08,1,India,New Zealand,7,middle,MJ Santner,6,0,6,3,1,0,0,98,0,14.0
+1512773,2026-03-08,1,India,New Zealand,8,middle,R Ravindra,12,1,6,2,2,0,0,110,1,13.75
+1512773,2026-03-08,1,India,New Zealand,9,middle,MJ Santner,5,0,6,1,0,0,0,115,1,12.78
+1512773,2026-03-08,1,India,New Zealand,10,middle,JDS Neesham,12,0,6,1,2,0,0,127,1,12.7
+1512773,2026-03-08,1,India,New Zealand,11,middle,MJ Santner,10,0,6,1,0,1,0,137,1,12.45
+1512773,2026-03-08,1,India,New Zealand,12,middle,LH Ferguson,24,0,6,0,1,3,0,161,1,13.42
+1512773,2026-03-08,1,India,New Zealand,13,middle,MJ Henry,10,0,6,1,0,1,0,171,1,13.15
+1512773,2026-03-08,1,India,New Zealand,14,middle,R Ravindra,20,0,6,1,0,3,0,191,1,13.64
+1512773,2026-03-08,1,India,New Zealand,15,middle,MJ Santner,12,0,6,2,1,1,0,203,1,13.53
+1512773,2026-03-08,1,India,New Zealand,16,death,JDS Neesham,1,3,6,5,0,0,0,204,4,12.75
+1512773,2026-03-08,1,India,New Zealand,17,death,JA Duffy,7,0,6,0,0,0,0,211,4,12.41
+1512773,2026-03-08,1,India,New Zealand,18,death,JDS Neesham,9,0,6,1,1,0,0,220,4,12.22
+1512773,2026-03-08,1,India,New Zealand,19,death,MJ Henry,11,1,6,1,0,1,0,231,5,12.16
+1512773,2026-03-08,1,India,New Zealand,20,death,JDS Neesham,24,0,6,1,3,2,0,255,5,12.75
+1512773,2026-03-08,2,New Zealand,India,1,powerplay,Arshdeep Singh,4,0,6,3,0,0,1,4,0,4.0
+1512773,2026-03-08,2,New Zealand,India,2,powerplay,HH Pandya,21,0,6,1,2,2,0,25,0,12.5
+1512773,2026-03-08,2,New Zealand,India,3,powerplay,AR Patel,7,1,6,2,1,0,0,32,1,10.67
+1512773,2026-03-08,2,New Zealand,India,4,powerplay,JJ Bumrah,4,1,6,3,0,0,0,36,2,9.0
+1512773,2026-03-08,2,New Zealand,India,5,powerplay,AR Patel,11,1,6,3,1,1,0,47,3,9.4
+1512773,2026-03-08,2,New Zealand,India,6,powerplay,JJ Bumrah,5,0,6,2,0,0,0,52,3,8.67
+1512773,2026-03-08,2,New Zealand,India,7,middle,CV Varun,16,0,6,1,0,2,0,68,3,9.71
+1512773,2026-03-08,2,New Zealand,India,8,middle,HH Pandya,4,1,6,2,0,0,0,72,4,9.0
+1512773,2026-03-08,2,New Zealand,India,9,middle,CV Varun,11,1,6,3,1,0,4,83,5,9.22
+1512773,2026-03-08,2,New Zealand,India,10,middle,HH Pandya,5,0,6,2,0,0,0,88,5,8.8
+1512773,2026-03-08,2,New Zealand,India,11,middle,Arshdeep Singh,15,0,6,2,0,2,1,103,5,9.36
+1512773,2026-03-08,2,New Zealand,India,12,middle,CV Varun,16,0,6,0,0,2,0,119,5,9.92
+1512773,2026-03-08,2,New Zealand,India,13,middle,AR Patel,9,1,6,3,2,0,0,128,6,9.85
+1512773,2026-03-08,2,New Zealand,India,14,middle,HH Pandya,6,0,6,1,0,0,1,134,6,9.57
+1512773,2026-03-08,2,New Zealand,India,15,middle,Arshdeep Singh,5,0,6,4,0,0,2,139,6,9.27
+1512773,2026-03-08,2,New Zealand,India,16,death,JJ Bumrah,4,2,6,3,0,0,1,143,8,8.94
+1512773,2026-03-08,2,New Zealand,India,17,death,Arshdeep Singh,9,0,6,2,1,0,2,152,8,8.94
+1512773,2026-03-08,2,New Zealand,India,18,death,JJ Bumrah,2,1,6,4,0,0,0,154,9,8.56
+1512773,2026-03-08,2,New Zealand,India,19,death,Abhishek Sharma,5,1,6,1,0,0,0,159,10,8.37
